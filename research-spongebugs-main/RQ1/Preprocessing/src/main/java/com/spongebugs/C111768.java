@@ -1,0 +1,7 @@
+package com.sorald;
+public class C111768{
+public boolean posNeg(int a, int b, boolean negative) {
+  return ((negative) && (a < 0 && b < 0)) || ((!negative)  && ((a < 0) == (b > 0)));
+}
+
+}

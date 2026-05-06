@@ -1,0 +1,13 @@
+package com.sorald;
+public class C41955{
+public static String revSentence (String str) {
+    String []     givenString = str.split(" ");
+    String        result      = "";
+
+    for (int i = givenString.length-1 ; i >= 0 ; i--) { 
+        result += givenString[i];
+    }
+    return result;
+}
+
+}

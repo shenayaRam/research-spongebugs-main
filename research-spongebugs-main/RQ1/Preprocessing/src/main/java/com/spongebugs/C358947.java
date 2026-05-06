@@ -1,0 +1,16 @@
+package com.sorald;
+public class C358947{
+     public static void main(String[] args) {
+        // TODO code application logic here
+        String str = "c,b,\"c,d\"";
+        System.out.println(str);
+           if(str.contains("\"")){
+              str= str.replaceAll("\"", " ");
+              //System.out.println(str);
+              str = str.replaceAll(" ", "");
+              System.out.println(str);
+
+           }
+    }       
+
+}

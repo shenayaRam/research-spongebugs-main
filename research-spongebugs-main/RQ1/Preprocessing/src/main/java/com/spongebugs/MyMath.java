@@ -1,0 +1,11 @@
+package com.sorald;
+public class MyMath {
+
+ public static int com;
+
+ public int squareIt(int a, int b) {
+     com = a * b;
+     return com; // return a*b;
+    }
+}
+

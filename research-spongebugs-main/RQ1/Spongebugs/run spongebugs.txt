@@ -1,0 +1,9 @@
+To install
+java -jar spongebugs-runner-2.0.0.jar 
+
+To run:
+            jar path                                            project path  
+java -jar "C:\spongebugs-runner-2.0.0.jar" "C:\Users\user\skool\sonar\src"
+
+I used 
+java -jar "C:\Users\user\skool\research-spongebugs\RQ1\Spongebugs\spongebugs-runner-2.0.0.jar" "C:\Users\user\skool\research-spongebugs\RQ1\Spongebugs\src" --excludeRules=C2

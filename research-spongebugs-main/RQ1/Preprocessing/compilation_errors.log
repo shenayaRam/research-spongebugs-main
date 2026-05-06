@@ -1,0 +1,4405 @@
+src/main/java/com/sorald/SuperFlash.java:2: error: cannot find symbol
+public class SuperFlash extends Flash {
+                                ^
+  symbol: class Flash
+src/main/java/com/sorald/SuperFlash.java:3: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+2 errors
+src/main/java/com/sorald/SuperClass.java:11: error: class SubClass is public, should be declared in a file named SubClass.java
+public class SubClass extends SuperClass{
+       ^
+src/main/java/com/sorald/SuperClass.java:27: error: class Inheritance is public, should be declared in a file named Inheritance.java
+public class Inheritance {
+       ^
+2 errors
+src/main/java/com/sorald/CounterTest.java:4: error: cannot find symbol
+      VeryImportantCounterPublic counter = new VeryImportantCounterPublic(3);
+      ^
+  symbol:   class VeryImportantCounterPublic
+  location: class CounterTest
+src/main/java/com/sorald/CounterTest.java:4: error: cannot find symbol
+      VeryImportantCounterPublic counter = new VeryImportantCounterPublic(3);
+                                               ^
+  symbol:   class VeryImportantCounterPublic
+  location: class CounterTest
+src/main/java/com/sorald/CounterTest.java:16: error: cannot find symbol
+      VeryImportantCounterPrivate counter2 = new VeryImportantCounterPrivate(3);
+      ^
+  symbol:   class VeryImportantCounterPrivate
+  location: class CounterTest
+src/main/java/com/sorald/CounterTest.java:16: error: cannot find symbol
+      VeryImportantCounterPrivate counter2 = new VeryImportantCounterPrivate(3);
+                                                 ^
+  symbol:   class VeryImportantCounterPrivate
+  location: class CounterTest
+4 errors
+src/main/java/com/sorald/Select.java:4: error: cannot find symbol
+public class Select extends Sort{
+                            ^
+  symbol: class Sort
+1 error
+src/main/java/com/sorald/StadiumPanel.java:8: error: cannot find symbol
+private Stadium model;
+        ^
+  symbol:   class Stadium
+  location: class StadiumPanel
+src/main/java/com/sorald/StadiumPanel.java:10: error: cannot find symbol
+public Seat[][] seatButtons = new Seat[27][35];
+       ^
+  symbol:   class Seat
+  location: class StadiumPanel
+src/main/java/com/sorald/StadiumPanel.java:12: error: cannot find symbol
+public StadiumPanel(Stadium m) {
+                    ^
+  symbol:   class Stadium
+  location: class StadiumPanel
+src/main/java/com/sorald/StadiumPanel.java:10: error: cannot find symbol
+public Seat[][] seatButtons = new Seat[27][35];
+                                  ^
+  symbol:   class Seat
+  location: class StadiumPanel
+src/main/java/com/sorald/StadiumPanel.java:15: error: cannot find symbol
+    Seat[][] seatButtons = model.getSeats();
+    ^
+  symbol:   class Seat
+  location: class StadiumPanel
+src/main/java/com/sorald/StadiumPanel.java:52: error: cannot find symbol
+    f.getContentPane().add(new StadiumPanel(new Stadium()));
+                                                ^
+  symbol:   class Stadium
+  location: class StadiumPanel
+6 errors
+src/main/java/com/sorald/MainControl.java:7: error: package javafx.animation does not exist
+import javafx.animation.KeyFrame;
+                       ^
+src/main/java/com/sorald/MainControl.java:8: error: package javafx.animation does not exist
+import javafx.animation.Timeline;
+                       ^
+src/main/java/com/sorald/MainControl.java:9: error: package javafx.animation does not exist
+import javafx.animation.TimelineBuilder;
+                       ^
+src/main/java/com/sorald/MainControl.java:10: error: package javafx.event does not exist
+import javafx.event.ActionEvent;
+                   ^
+src/main/java/com/sorald/MainControl.java:11: error: package javafx.event does not exist
+import javafx.event.EventHandler;
+                   ^
+src/main/java/com/sorald/MainControl.java:12: error: package javafx.fxml does not exist
+import javafx.fxml.Initializable;
+                  ^
+src/main/java/com/sorald/MainControl.java:13: error: package javafx.util does not exist
+import javafx.util.Duration;
+                  ^
+src/main/java/com/sorald/MainControl.java:16: error: cannot find symbol
+public class MainControl implements Initializable{
+                                    ^
+  symbol: class Initializable
+src/main/java/com/sorald/MainControl.java:18: error: cannot find symbol
+    Timeline tick = TimelineBuilder.create()//creates a new Timeline
+    ^
+  symbol:   class Timeline
+  location: class MainControl
+src/main/java/com/sorald/MainControl.java:29: error: cannot find symbol
+    .cycleCount(Timeline.INDEFINITE)
+                ^
+  symbol:   variable Timeline
+  location: class MainControl
+src/main/java/com/sorald/MainControl.java:20: error: cannot find symbol
+       new KeyFrame(
+           ^
+  symbol:   class KeyFrame
+  location: class MainControl
+src/main/java/com/sorald/MainControl.java:21: error: cannot find symbol
+            new Duration(10),//This is how often it updates in milliseconds
+                ^
+  symbol:   class Duration
+  location: class MainControl
+src/main/java/com/sorald/MainControl.java:22: error: cannot find symbol
+            new EventHandler<ActionEvent>() {
+                ^
+  symbol:   class EventHandler
+  location: class MainControl
+src/main/java/com/sorald/MainControl.java:22: error: cannot find symbol
+            new EventHandler<ActionEvent>() {
+                             ^
+  symbol:   class ActionEvent
+  location: class MainControl
+src/main/java/com/sorald/MainControl.java:23: error: cannot find symbol
+                  public void handle(ActionEvent t) {
+                                     ^
+  symbol: class ActionEvent
+src/main/java/com/sorald/MainControl.java:18: error: cannot find symbol
+    Timeline tick = TimelineBuilder.create()//creates a new Timeline
+                    ^
+  symbol:   variable TimelineBuilder
+  location: class MainControl
+16 errors
+src/main/java/com/sorald/C92584.java:2: error: cannot find symbol
+class PartTimeEmployee extends Employee { }
+                               ^
+  symbol: class Employee
+1 error
+src/main/java/com/sorald/message.java:2: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/message.java:3: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/message.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/message.java:6: error: cannot find symbol
+@XmlRootElement
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/message.java:15: error: cannot find symbol
+    @XmlAttribute 
+     ^
+  symbol:   class XmlAttribute
+  location: class message
+src/main/java/com/sorald/message.java:27: error: cannot find symbol
+    @XmlAttribute 
+     ^
+  symbol:   class XmlAttribute
+  location: class message
+src/main/java/com/sorald/message.java:39: error: cannot find symbol
+    @XmlElement  
+     ^
+  symbol:   class XmlElement
+  location: class message
+src/main/java/com/sorald/message.java:51: error: cannot find symbol
+    @XmlElement  
+     ^
+  symbol:   class XmlElement
+  location: class message
+8 errors
+src/main/java/com/sorald/RestrictedValidation.java:2: error: cannot find symbol
+public class RestrictedValidation extends Validation { }
+                                          ^
+  symbol: class Validation
+1 error
+src/main/java/com/sorald/SavingAccount.java:2: error: cannot find symbol
+public class SavingAccount extends Account {
+                                   ^
+  symbol: class Account
+src/main/java/com/sorald/SavingAccount.java:5: error: cannot find symbol
+        return balance * rate;
+               ^
+  symbol:   variable balance
+  location: class SavingAccount
+2 errors
+src/main/java/com/sorald/MinimalView.java:3: error: class AComplete is public, should be declared in a file named AComplete.java
+public class AComplete extends MinimalView { };
+       ^
+src/main/java/com/sorald/MinimalView.java:4: error: class BComplete is public, should be declared in a file named BComplete.java
+public class BComplete extends MinimalView { };
+       ^
+2 errors
+src/main/java/com/sorald/testclass.java:4: error: class TestClass is public, should be declared in a file named TestClass.java
+public class TestClass{
+       ^
+1 error
+src/main/java/com/sorald/ScoreRecord.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/ScoreRecord.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlType;
+                                ^
+src/main/java/com/sorald/ScoreRecord.java:7: error: cannot find symbol
+@XmlRootElement(name = "Mark")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/ScoreRecord.java:8: error: cannot find symbol
+@XmlType(propOrder = { "sub", "percent" })
+ ^
+  symbol: class XmlType
+4 errors
+src/main/java/com/sorald/ProfilPane.java:5: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/ProfilPane.java:6: error: package javafx.fxml does not exist
+import javafx.fxml.FXMLLoader;
+                  ^
+src/main/java/com/sorald/ProfilPane.java:7: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.AnchorPane;
+                          ^
+src/main/java/com/sorald/ProfilPane.java:9: error: cannot find symbol
+public class ProfilPane extends AnchorPane {
+                                ^
+  symbol: class AnchorPane
+src/main/java/com/sorald/ProfilPane.java:22: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class ProfilPane
+src/main/java/com/sorald/ProfilPane.java:27: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class ProfilPane
+src/main/java/com/sorald/ProfilPane.java:32: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class ProfilPane
+src/main/java/com/sorald/ProfilPane.java:13: error: cannot find symbol
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("my.fxml"));
+            ^
+  symbol:   class FXMLLoader
+  location: class ProfilPane
+src/main/java/com/sorald/ProfilPane.java:13: error: cannot find symbol
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("my.fxml"));
+                                    ^
+  symbol:   class FXMLLoader
+  location: class ProfilPane
+src/main/java/com/sorald/ProfilPane.java:13: error: cannot find symbol
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("my.fxml"));
+                                               ^
+  symbol:   method getClass()
+  location: class ProfilPane
+10 errors
+src/main/java/com/sorald/MyResponse.java:2: error: cannot find symbol
+public class MyResponse extends JsonResponse {
+                                ^
+  symbol: class JsonResponse
+1 error
+src/main/java/com/sorald/Root.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/Root.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/Root.java:8: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/Root.java:9: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/Root.java:11: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/Root.java:12: error: cannot find symbol
+@XmlRootElement(name = "root")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/Root.java:16: error: cannot find symbol
+    private List<MyList> list = new ArrayList<>();
+                 ^
+  symbol:   class MyList
+  location: class Root
+src/main/java/com/sorald/Root.java:21: error: cannot find symbol
+    public List<MyList> getList() {
+                ^
+  symbol:   class MyList
+  location: class Root
+src/main/java/com/sorald/Root.java:25: error: cannot find symbol
+    public void setList(List<MyList> list) {
+                             ^
+  symbol:   class MyList
+  location: class Root
+src/main/java/com/sorald/Root.java:11: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/Root.java:15: error: cannot find symbol
+    @XmlElement(name = "myList")
+     ^
+  symbol:   class XmlElement
+  location: class Root
+11 errors
+src/main/java/com/sorald/ChangeTitleController.java:5: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/ChangeTitleController.java:6: error: package javafx.fxml does not exist
+import javafx.fxml.Initializable;
+                  ^
+src/main/java/com/sorald/ChangeTitleController.java:7: error: package javafx.scene.control does not exist
+import javafx.scene.control.TextField;
+                           ^
+src/main/java/com/sorald/ChangeTitleController.java:8: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/ChangeTitleController.java:10: error: cannot find symbol
+public class ChangeTitleController implements Initializable {
+                                              ^
+  symbol: class Initializable
+src/main/java/com/sorald/ChangeTitleController.java:12: error: cannot find symbol
+  @FXML private TextField input;
+                ^
+  symbol:   class TextField
+  location: class ChangeTitleController
+src/main/java/com/sorald/ChangeTitleController.java:12: error: cannot find symbol
+  @FXML private TextField input;
+   ^
+  symbol:   class FXML
+  location: class ChangeTitleController
+src/main/java/com/sorald/ChangeTitleController.java:19: error: cannot find symbol
+  @FXML private void doStuff() {
+   ^
+  symbol:   class FXML
+  location: class ChangeTitleController
+src/main/java/com/sorald/ChangeTitleController.java:14: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+src/main/java/com/sorald/ChangeTitleController.java:20: error: cannot find symbol
+    Stage primStage = (Stage) input.getScene().getWindow();
+    ^
+  symbol:   class Stage
+  location: class ChangeTitleController
+src/main/java/com/sorald/ChangeTitleController.java:20: error: cannot find symbol
+    Stage primStage = (Stage) input.getScene().getWindow();
+                       ^
+  symbol:   class Stage
+  location: class ChangeTitleController
+11 errors
+src/main/java/com/sorald/Element.java:7: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXB;
+                     ^
+src/main/java/com/sorald/Element.java:8: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Element.java:17: error: cannot find symbol
+    @XmlAttribute
+     ^
+  symbol:   class XmlAttribute
+  location: class Element
+src/main/java/com/sorald/Element.java:27: error: cannot find symbol
+    @XmlAttribute
+     ^
+  symbol:   class XmlAttribute
+  location: class Element
+src/main/java/com/sorald/Element.java:37: error: cannot find symbol
+    @XmlAttribute
+     ^
+  symbol:   class XmlAttribute
+  location: class Element
+src/main/java/com/sorald/Element.java:58: error: cannot find symbol
+        Element e = JAXB.unmarshal(new File("C:/testFile.xml"), Element.class);
+                    ^
+  symbol:   variable JAXB
+  location: class Element
+6 errors
+src/main/java/com/sorald/StartingPoint.java:4: error: cannot find symbol
+    private Position position;
+            ^
+  symbol:   class Position
+  location: class StartingPoint
+src/main/java/com/sorald/StartingPoint.java:12: error: cannot find symbol
+    public Position getPosition() {
+           ^
+  symbol:   class Position
+  location: class StartingPoint
+src/main/java/com/sorald/StartingPoint.java:15: error: cannot find symbol
+    public void setPosition(Position position) {
+                            ^
+  symbol:   class Position
+  location: class StartingPoint
+3 errors
+src/main/java/com/sorald/Bidder.java:2: error: cannot find symbol
+public class Bidder extends User{
+                            ^
+  symbol: class User
+src/main/java/com/sorald/Bidder.java:27: error: cannot find symbol
+    static ArrayList<Bidder> BidderArray = new ArrayList<Bidder>();
+           ^
+  symbol:   class ArrayList
+  location: class Bidder
+src/main/java/com/sorald/Bidder.java:27: error: cannot find symbol
+    static ArrayList<Bidder> BidderArray = new ArrayList<Bidder>();
+                                               ^
+  symbol:   class ArrayList
+  location: class Bidder
+3 errors
+src/main/java/com/sorald/BooleanAdapter.java:2: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/BooleanAdapter.java:3: error: package javax.xml.bind.annotation.adapters does not exist
+import javax.xml.bind.annotation.adapters.XmlAdapter;
+                                         ^
+src/main/java/com/sorald/BooleanAdapter.java:5: error: cannot find symbol
+public class BooleanAdapter extends XmlAdapter<BooleanAdapter.AdaptedBoolean, Boolean> {
+                                    ^
+  symbol: class XmlAdapter
+src/main/java/com/sorald/BooleanAdapter.java:9: error: cannot find symbol
+        @XmlAttribute
+         ^
+  symbol:   class XmlAttribute
+  location: class AdaptedBoolean
+src/main/java/com/sorald/BooleanAdapter.java:14: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/BooleanAdapter.java:19: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+6 errors
+src/main/java/com/sorald/XXX.java:6: error: cannot find symbol
+        Foo instance = Foo.getInstance();
+        ^
+  symbol:   class Foo
+  location: class XXX
+src/main/java/com/sorald/XXX.java:6: error: cannot find symbol
+        Foo instance = Foo.getInstance();
+                       ^
+  symbol:   variable Foo
+  location: class XXX
+2 errors
+src/main/java/com/sorald/CustomExceptionExample.java:11: error: cannot find symbol
+        public static void main(String[] args) throws MyException {
+                                                      ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+src/main/java/com/sorald/CustomExceptionExample.java:19: error: cannot find symbol
+        private static void processErrorCodes(MyException e) throws MyException {
+                                              ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+src/main/java/com/sorald/CustomExceptionExample.java:19: error: cannot find symbol
+        private static void processErrorCodes(MyException e) throws MyException {
+                                                                    ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+src/main/java/com/sorald/CustomExceptionExample.java:36: error: cannot find symbol
+        private static void processFile(String file) throws MyException {      
+                                                            ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+src/main/java/com/sorald/CustomExceptionExample.java:14: error: cannot find symbol
+            } catch (MyException e) {
+                     ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+src/main/java/com/sorald/CustomExceptionExample.java:41: error: cannot find symbol
+                throw new MyException(e.getMessage(),"FILE_NOT_FOUND_EXCEPTION");
+                          ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+src/main/java/com/sorald/CustomExceptionExample.java:46: error: cannot find symbol
+                    throw new MyException(e.getMessage(),"FILE_CLOSE_EXCEPTION");
+                              ^
+  symbol:   class MyException
+  location: class CustomExceptionExample
+7 errors
+src/main/java/com/sorald/DataHolder.java:2: error: cannot find symbol
+public class DataHolder<T extends Data> {
+                                  ^
+  symbol: class Data
+1 error
+src/main/java/com/sorald/ScriptTest.java:11: error: package jdk.nashorn.api.scripting does not exist
+import jdk.nashorn.api.scripting.NashornScriptEngineFactory;
+                                ^
+src/main/java/com/sorald/ScriptTest.java:29: error: cannot find symbol
+        NashornScriptEngineFactory factory = new NashornScriptEngineFactory();
+        ^
+  symbol:   class NashornScriptEngineFactory
+  location: class ScriptTest
+src/main/java/com/sorald/ScriptTest.java:29: error: cannot find symbol
+        NashornScriptEngineFactory factory = new NashornScriptEngineFactory();
+                                                 ^
+  symbol:   class NashornScriptEngineFactory
+  location: class ScriptTest
+3 errors
+src/main/java/com/sorald/LabeledComboBoxController.java:4: error: package javafx.beans.property does not exist
+import javafx.beans.property.BooleanProperty;
+                            ^
+src/main/java/com/sorald/LabeledComboBoxController.java:5: error: package javafx.beans.property does not exist
+import javafx.beans.property.StringProperty;
+                            ^
+src/main/java/com/sorald/LabeledComboBoxController.java:6: error: package javafx.collections does not exist
+import javafx.collections.ObservableList;
+                         ^
+src/main/java/com/sorald/LabeledComboBoxController.java:7: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/LabeledComboBoxController.java:8: error: package javafx.scene.control does not exist
+import javafx.scene.control.ComboBox;
+                           ^
+src/main/java/com/sorald/LabeledComboBoxController.java:9: error: package javafx.scene.control does not exist
+import javafx.scene.control.Label;
+                           ^
+src/main/java/com/sorald/LabeledComboBoxController.java:10: error: package javafx.scene.control does not exist
+import javafx.scene.control.SingleSelectionModel;
+                           ^
+src/main/java/com/sorald/LabeledComboBoxController.java:14: error: cannot find symbol
+    private Label label ;
+            ^
+  symbol:   class Label
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:16: error: cannot find symbol
+    private ComboBox<T> comboBox ;
+            ^
+  symbol:   class ComboBox
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:24: error: cannot find symbol
+    public StringProperty textProperty() {
+           ^
+  symbol:   class StringProperty
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:28: error: cannot find symbol
+    public ObservableList<T> getItems() {
+           ^
+  symbol:   class ObservableList
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:31: error: cannot find symbol
+    public void setItems(ObservableList<T> items) {
+                         ^
+  symbol:   class ObservableList
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:43: error: cannot find symbol
+    public BooleanProperty wrapTextProperty() {
+           ^
+  symbol:   class BooleanProperty
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:47: error: cannot find symbol
+    public SingleSelectionModel<T> getSelectionModel() {
+           ^
+  symbol:   class SingleSelectionModel
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:13: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+src/main/java/com/sorald/LabeledComboBoxController.java:15: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class LabeledComboBoxController<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBoxController
+16 errors
+src/main/java/com/sorald/C53393.java:2: error: cannot find symbol
+class Type1Model extends MyBaseTypeModel {
+                         ^
+  symbol: class MyBaseTypeModel
+src/main/java/com/sorald/C53393.java:6: error: cannot find symbol
+class Type2Model extends MyBaseTypeModel {
+                         ^
+  symbol: class MyBaseTypeModel
+2 errors
+src/main/java/com/sorald/C104031.java:2: error: cannot find symbol
+class NewArrayList extends ArrayList {
+                           ^
+  symbol: class ArrayList
+1 error
+src/main/java/com/sorald/C239872.java:5: error: cannot find symbol
+      AColoredItem(Color... colors) {
+                   ^
+  symbol:   class Color
+  location: class AColoredItem
+src/main/java/com/sorald/C239872.java:10: error: cannot find symbol
+      BColoredItem(Color... colors) {
+                   ^
+  symbol:   class Color
+  location: class BColoredItem
+2 errors
+src/main/java/com/sorald/gameOfLife.java:16: error: cannot find symbol
+        Grid grid = new Grid(x, y);
+        ^
+  symbol:   class Grid
+  location: class gameOfLife
+src/main/java/com/sorald/gameOfLife.java:16: error: cannot find symbol
+        Grid grid = new Grid(x, y);
+                        ^
+  symbol:   class Grid
+  location: class gameOfLife
+2 errors
+src/main/java/com/sorald/Link.java:15: error: class LinkList is public, should be declared in a file named LinkList.java
+public class LinkList {
+       ^
+1 error
+src/main/java/com/sorald/ClassOne.java:7: error: class ClassTwo is public, should be declared in a file named ClassTwo.java
+public class ClassTwo
+       ^
+1 error
+src/main/java/com/sorald/LabeledComboBox.java:7: error: package javafx.beans.property does not exist
+import javafx.beans.property.BooleanProperty;
+                            ^
+src/main/java/com/sorald/LabeledComboBox.java:8: error: package javafx.beans.property does not exist
+import javafx.beans.property.StringProperty;
+                            ^
+src/main/java/com/sorald/LabeledComboBox.java:9: error: package javafx.collections does not exist
+import javafx.collections.FXCollections;
+                         ^
+src/main/java/com/sorald/LabeledComboBox.java:10: error: package javafx.collections does not exist
+import javafx.collections.ObservableList;
+                         ^
+src/main/java/com/sorald/LabeledComboBox.java:11: error: package javafx.fxml does not exist
+import javafx.fxml.FXMLLoader;
+                  ^
+src/main/java/com/sorald/LabeledComboBox.java:12: error: package javafx.scene.control does not exist
+import javafx.scene.control.SingleSelectionModel;
+                           ^
+src/main/java/com/sorald/LabeledComboBox.java:13: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.VBox;
+                          ^
+src/main/java/com/sorald/LabeledComboBox.java:15: error: cannot find symbol
+public class LabeledComboBox<T> extends VBox {
+                                        ^
+  symbol: class VBox
+src/main/java/com/sorald/LabeledComboBox.java:17: error: cannot find symbol
+    private final LabeledComboBoxController<T> controller ;
+                  ^
+  symbol:   class LabeledComboBoxController
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:19: error: cannot find symbol
+    public LabeledComboBox(ObservableList<T> items, String text) {
+                           ^
+  symbol:   class ObservableList
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:27: error: cannot find symbol
+    public LabeledComboBox(ObservableList<T> items) {
+                           ^
+  symbol:   class ObservableList
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:39: error: cannot find symbol
+    private LabeledComboBoxController<T> load() {
+            ^
+  symbol:   class LabeledComboBoxController
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:62: error: cannot find symbol
+    public StringProperty textProperty() {
+           ^
+  symbol:   class StringProperty
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:74: error: cannot find symbol
+    public BooleanProperty wrapTextProperty() {
+           ^
+  symbol:   class BooleanProperty
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:78: error: cannot find symbol
+    public ObservableList<T> getItems() {
+           ^
+  symbol:   class ObservableList
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:81: error: cannot find symbol
+    public void setItems(ObservableList<T> items) {
+                         ^
+  symbol:   class ObservableList
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:84: error: cannot find symbol
+    public SingleSelectionModel<T> getSelectionModel() {
+           ^
+  symbol:   class SingleSelectionModel
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:32: error: cannot find symbol
+        this(FXCollections.observableArrayList(), text);
+             ^
+  symbol:   variable FXCollections
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:41: error: cannot find symbol
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(
+            ^
+  symbol:   class FXMLLoader
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:41: error: cannot find symbol
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(
+                                    ^
+  symbol:   class FXMLLoader
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+src/main/java/com/sorald/LabeledComboBox.java:41: error: cannot find symbol
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(
+                                               ^
+  symbol:   method getClass()
+  location: class LabeledComboBox<T>
+  where T is a type-variable:
+    T extends Object declared in class LabeledComboBox
+21 errors
+src/main/java/com/sorald/child.java:2: error: cannot find symbol
+public class child extends parent {
+                           ^
+  symbol: class parent
+1 error
+src/main/java/com/sorald/C273564.java:3: error: cannot find symbol
+   private Dog dog;
+           ^
+  symbol:   class Dog
+  location: class Boy
+src/main/java/com/sorald/C273564.java:5: error: cannot find symbol
+   public Boy(Dog dog) {
+              ^
+  symbol:   class Dog
+  location: class Boy
+2 errors
+src/main/java/com/sorald/mainMenu.java:17: error: cannot find symbol
+    public static void bugScan(aBug[] bugObjects, Scanner scan) {
+                               ^
+  symbol:   class aBug
+  location: class mainMenu
+src/main/java/com/sorald/mainMenu.java:11: error: cannot find symbol
+        aBug[] myBugs = new aBug[5];
+        ^
+  symbol:   class aBug
+  location: class mainMenu
+src/main/java/com/sorald/mainMenu.java:11: error: cannot find symbol
+        aBug[] myBugs = new aBug[5];
+                            ^
+  symbol:   class aBug
+  location: class mainMenu
+3 errors
+src/main/java/com/sorald/JAXBExample.java:3: error: package generated.User.Vaddresses does not exist
+import generated.User.Vaddresses.Address;
+                                ^
+src/main/java/com/sorald/JAXBExample.java:7: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBContext;
+                     ^
+src/main/java/com/sorald/JAXBExample.java:8: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBException;
+                     ^
+src/main/java/com/sorald/JAXBExample.java:9: error: package javax.xml.bind does not exist
+import javax.xml.bind.Unmarshaller;
+                     ^
+src/main/java/com/sorald/JAXBExample.java:17: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext.newInstance(User.class);
+        ^
+  symbol:   class JAXBContext
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:17: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext.newInstance(User.class);
+                                                          ^
+  symbol:   class User
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:17: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext.newInstance(User.class);
+                                  ^
+  symbol:   variable JAXBContext
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:19: error: cannot find symbol
+        Unmarshaller jaxbUnmarshaller = jaxbContext.createUnmarshaller();
+        ^
+  symbol:   class Unmarshaller
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:20: error: cannot find symbol
+        User user = (User) jaxbUnmarshaller.unmarshal(file);
+        ^
+  symbol:   class User
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:20: error: cannot find symbol
+        User user = (User) jaxbUnmarshaller.unmarshal(file);
+                     ^
+  symbol:   class User
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:24: error: cannot find symbol
+        for(Address address:user.getVaddresses().getAddress())
+            ^
+  symbol:   class Address
+  location: class JAXBExample
+src/main/java/com/sorald/JAXBExample.java:30: error: cannot find symbol
+      } catch (JAXBException e) {
+               ^
+  symbol:   class JAXBException
+  location: class JAXBExample
+12 errors
+src/main/java/com/sorald/SampleController.java:4: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/SampleController.java:5: error: package javafx.scene.chart does not exist
+import javafx.scene.chart.PieChart;
+                         ^
+src/main/java/com/sorald/SampleController.java:9: error: cannot find symbol
+    private PieChart doughnutChart ;
+            ^
+  symbol:   class PieChart
+  location: class SampleController
+src/main/java/com/sorald/SampleController.java:8: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class SampleController
+src/main/java/com/sorald/SampleController.java:13: error: package PieChart does not exist
+            new PieChart.Data("Grapefruit", 13),
+                        ^
+src/main/java/com/sorald/SampleController.java:14: error: package PieChart does not exist
+            new PieChart.Data("Oranges", 25),
+                        ^
+src/main/java/com/sorald/SampleController.java:15: error: package PieChart does not exist
+            new PieChart.Data("Plums", 10),
+                        ^
+src/main/java/com/sorald/SampleController.java:16: error: package PieChart does not exist
+            new PieChart.Data("Pears", 22),
+                        ^
+src/main/java/com/sorald/SampleController.java:17: error: package PieChart does not exist
+            new PieChart.Data("Apples", 30));
+                        ^
+9 errors
+src/main/java/com/sorald/StudentGroup.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/StudentGroup.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElementWrapper;
+                                ^
+src/main/java/com/sorald/StudentGroup.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/StudentGroup.java:8: error: cannot find symbol
+@XmlRootElement(name = "Records")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/StudentGroup.java:10: error: cannot find symbol
+    private List<Student> students;
+                 ^
+  symbol:   class Student
+  location: class StudentGroup
+src/main/java/com/sorald/StudentGroup.java:12: error: cannot find symbol
+    public void setStudents(List<Student> students) {
+                                 ^
+  symbol:   class Student
+  location: class StudentGroup
+src/main/java/com/sorald/StudentGroup.java:17: error: cannot find symbol
+    public List<Student> getStudents() {
+                ^
+  symbol:   class Student
+  location: class StudentGroup
+src/main/java/com/sorald/StudentGroup.java:16: error: cannot find symbol
+    @XmlElement(name = "StudentRecord")
+     ^
+  symbol:   class XmlElement
+  location: class StudentGroup
+8 errors
+src/main/java/com/sorald/NestingList.java:2: error: cannot find symbol
+public class NestingList extends ArrayList<NestingList> {
+                                 ^
+  symbol: class ArrayList
+1 error
+src/main/java/com/sorald/MethodChaining.java:8: error: cannot find symbol
+    ExampleJavaArray mExampleJavaArray = new ExampleJavaArray();
+    ^
+  symbol:   class ExampleJavaArray
+  location: class MethodChaining
+src/main/java/com/sorald/MethodChaining.java:8: error: cannot find symbol
+    ExampleJavaArray mExampleJavaArray = new ExampleJavaArray();
+                                             ^
+  symbol:   class ExampleJavaArray
+  location: class MethodChaining
+2 errors
+src/main/java/com/sorald/Product.java:10: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/Product.java:11: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/Product.java:12: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Product.java:14: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/Product.java:29: error: cannot find symbol
+private  List<Column> column;
+              ^
+  symbol:   class Column
+  location: class Product
+src/main/java/com/sorald/Product.java:32: error: cannot find symbol
+public List<Column> getColumn() {
+            ^
+  symbol:   class Column
+  location: class Product
+src/main/java/com/sorald/Product.java:36: error: cannot find symbol
+public void setColumn(List<Column> column) {
+                           ^
+  symbol:   class Column
+  location: class Product
+src/main/java/com/sorald/Product.java:14: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/Product.java:16: error: cannot find symbol
+@XmlAttribute(name="name")
+ ^
+  symbol:   class XmlAttribute
+  location: class Product
+9 errors
+src/main/java/com/sorald/TimeoutThread.java:13: error: cannot find symbol
+    public Runa run = null;
+           ^
+  symbol:   class Runa
+  location: class TimeoutThread
+src/main/java/com/sorald/TimeoutThread.java:23: error: cannot find symbol
+    public TimeoutThread(Runa runit, long timeout) {
+                         ^
+  symbol:   class Runa
+  location: class TimeoutThread
+src/main/java/com/sorald/TimeoutThread.java:20: error: cannot find symbol
+        this(new Runa(runit), timeout);
+                 ^
+  symbol:   class Runa
+  location: class TimeoutThread
+src/main/java/com/sorald/TimeoutThread.java:19: error: recursive constructor invocation
+    public TimeoutThread(Runnable runit, long timeout) {
+           ^
+4 errors
+src/main/java/com/sorald/MyList.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/MyList.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/MyList.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/MyList.java:8: error: cannot find symbol
+@XmlRootElement(name = "myList")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/MyList.java:9: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/MyList.java:9: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+6 errors
+src/main/java/com/sorald/Testgui.java:12: error: class TestGUI is public, should be declared in a file named TestGUI.java
+public class TestGUI {
+       ^
+1 error
+src/main/java/com/sorald/SomeRunnable.java:17: error: class NameShouter is public, should be declared in a file named NameShouter.java
+public class NameShouter {
+       ^
+1 error
+src/main/java/com/sorald/Customer.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Customer.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/Customer.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/Customer.java:14: error: cannot find symbol
+@XmlRootElement
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/Customer.java:29: error: cannot find symbol
+@XmlAttribute
+ ^
+  symbol:   class XmlAttribute
+  location: class Customer
+src/main/java/com/sorald/Customer.java:38: error: cannot find symbol
+@XmlElement
+ ^
+  symbol:   class XmlElement
+  location: class Customer
+src/main/java/com/sorald/Customer.java:47: error: cannot find symbol
+@XmlElement
+ ^
+  symbol:   class XmlElement
+  location: class Customer
+src/main/java/com/sorald/Customer.java:56: error: cannot find symbol
+@XmlElement
+ ^
+  symbol:   class XmlElement
+  location: class Customer
+src/main/java/com/sorald/Customer.java:65: error: cannot find symbol
+@XmlElement
+ ^
+  symbol:   class XmlElement
+  location: class Customer
+9 errors
+src/main/java/com/sorald/Communicator.java:11: error: cannot find symbol
+    public MainFrame frame;
+           ^
+  symbol:   class MainFrame
+  location: class Communicator
+1 error
+src/main/java/com/sorald/ListTest.java:8: error: cannot find symbol
+        ArrayList foo = new SimilarList();
+                            ^
+  symbol:   class SimilarList
+  location: class ListTest
+Note: src/main/java/com/sorald/ListTest.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 error
+src/main/java/com/sorald/Support.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/Support.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/Support.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Support.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/Support.java:8: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/Support.java:9: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlType;
+                                ^
+src/main/java/com/sorald/Support.java:11: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/Support.java:12: error: cannot find symbol
+@XmlType(name = "", propOrder = { "pattern", "prefix", "template", "styleClass" })
+ ^
+  symbol: class XmlType
+src/main/java/com/sorald/Support.java:13: error: cannot find symbol
+@XmlRootElement(name = "support")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/Support.java:20: error: cannot find symbol
+    protected List<Template> template;
+                   ^
+  symbol:   class Template
+  location: class Support
+src/main/java/com/sorald/Support.java:42: error: cannot find symbol
+    public List<Template> getTemplate() {
+                ^
+  symbol:   class Template
+  location: class Support
+src/main/java/com/sorald/Support.java:11: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/Support.java:16: error: cannot find symbol
+    @XmlElement(required = true)
+     ^
+  symbol:   class XmlElement
+  location: class Support
+src/main/java/com/sorald/Support.java:18: error: cannot find symbol
+    @XmlElement(required = true)
+     ^
+  symbol:   class XmlElement
+  location: class Support
+src/main/java/com/sorald/Support.java:21: error: cannot find symbol
+    @XmlElement(name = "style-class")
+     ^
+  symbol:   class XmlElement
+  location: class Support
+src/main/java/com/sorald/Support.java:23: error: cannot find symbol
+    @XmlAttribute
+     ^
+  symbol:   class XmlAttribute
+  location: class Support
+src/main/java/com/sorald/Support.java:44: error: cannot find symbol
+            template = new ArrayList<Template>();
+                                     ^
+  symbol:   class Template
+  location: class Support
+17 errors
+src/main/java/com/sorald/NewFamilyTree.java:39: error: cannot find symbol
+        NewPerson np = new NewPerson(ft);
+        ^
+  symbol:   class NewPerson
+  location: class NewFamilyTree
+src/main/java/com/sorald/NewFamilyTree.java:39: error: cannot find symbol
+        NewPerson np = new NewPerson(ft);
+                           ^
+  symbol:   class NewPerson
+  location: class NewFamilyTree
+2 errors
+src/main/java/com/sorald/TestShuffle.java:5: error: cannot find symbol
+        Deck myDeck = new Deck();
+        ^
+  symbol:   class Deck
+  location: class TestShuffle
+src/main/java/com/sorald/TestShuffle.java:5: error: cannot find symbol
+        Deck myDeck = new Deck();
+                          ^
+  symbol:   class Deck
+  location: class TestShuffle
+src/main/java/com/sorald/TestShuffle.java:9: error: cannot find symbol
+                Card nextCard = myDeck.deal();
+                ^
+  symbol:   class Card
+  location: class TestShuffle
+3 errors
+src/main/java/com/sorald/BinaryTree.java:6: error: package com.shi.tree does not exist
+import com.shi.tree.Node;
+                   ^
+src/main/java/com/sorald/BinaryTree.java:13: error: cannot find symbol
+Node root;
+^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:86: error: cannot find symbol
+public void inOrderTraverseTree(Node focusNode) {
+                                ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:106: error: cannot find symbol
+public void preorderTraverseTree(Node focusNode) {
+                                 ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:119: error: cannot find symbol
+public void postOrderTraverseTree(Node focusNode) {
+                                  ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:132: error: cannot find symbol
+public Node findNode(int key) {
+       ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:19: error: cannot find symbol
+Node newNode = new Node(key, name);
+^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:19: error: cannot find symbol
+Node newNode = new Node(key, name);
+                   ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:32: error: cannot find symbol
+    Node focusNode = root;
+    ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:36: error: cannot find symbol
+    Node parent;
+    ^
+  symbol:   class Node
+  location: class BinaryTree
+src/main/java/com/sorald/BinaryTree.java:136: error: cannot find symbol
+Node focusNode = root;
+^
+  symbol:   class Node
+  location: class BinaryTree
+11 errors
+src/main/java/com/sorald/ListOfRectangles.java:2: error: cannot find symbol
+public class ListOfRectangles extends ArrayList<Rectangle> {}
+                                      ^
+  symbol: class ArrayList
+src/main/java/com/sorald/ListOfRectangles.java:2: error: cannot find symbol
+public class ListOfRectangles extends ArrayList<Rectangle> {}
+                                                ^
+  symbol: class Rectangle
+2 errors
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:2: error: package javafx.scene.control does not exist
+import javafx.scene.control.TreeCell;
+                           ^
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:3: error: package javafx.scene.control does not exist
+import javafx.scene.control.TreeView;
+                           ^
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:4: error: package javafx.util does not exist
+import javafx.util.Callback;
+                  ^
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:6: error: cannot find symbol
+public class CheckBoxTreeCellFactoryExt<T> implements Callback<TreeView<T>, TreeCell<T>>
+                                                      ^
+  symbol: class Callback
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:6: error: cannot find symbol
+public class CheckBoxTreeCellFactoryExt<T> implements Callback<TreeView<T>, TreeCell<T>>
+                                                               ^
+  symbol: class TreeView
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:6: error: cannot find symbol
+public class CheckBoxTreeCellFactoryExt<T> implements Callback<TreeView<T>, TreeCell<T>>
+                                                                            ^
+  symbol: class TreeCell
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:9: error: cannot find symbol
+    public TreeCell<T> call(TreeView<T> tv)
+                            ^
+  symbol:   class TreeView
+  location: class CheckBoxTreeCellFactoryExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellFactoryExt
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:9: error: cannot find symbol
+    public TreeCell<T> call(TreeView<T> tv)
+           ^
+  symbol:   class TreeCell
+  location: class CheckBoxTreeCellFactoryExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellFactoryExt
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:8: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/CheckBoxTreeCellFactoryExt.java:11: error: cannot find symbol
+        return new CheckBoxTreeCellExt<T>();
+                   ^
+  symbol:   class CheckBoxTreeCellExt
+  location: class CheckBoxTreeCellFactoryExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellFactoryExt
+10 errors
+src/main/java/com/sorald/C349507.java:20: error: cannot find symbol
+    public String fight(final Player player) {
+                              ^
+  symbol:   class Player
+  location: class Enemy
+1 error
+src/main/java/com/sorald/Logger.java:8: error: class BasicLogger is public, should be declared in a file named BasicLogger.java
+public class BasicLogger extends Logger {
+       ^
+1 error
+src/main/java/com/sorald/CloneMe.java:4: error: cannot find symbol
+   Another another;
+   ^
+  symbol:   class Another
+  location: class CloneMe
+src/main/java/com/sorald/CloneMe.java:6: error: cannot find symbol
+   public CloneMe(int newVersion, Another obj) {
+                                  ^
+  symbol:   class Another
+  location: class CloneMe
+2 errors
+src/main/java/com/sorald/ShareData.java:15: error: cannot find symbol
+    public ArrayList<String[]> arrayList;  
+           ^
+  symbol:   class ArrayList
+  location: class ShareData
+1 error
+src/main/java/com/sorald/ResponseAsList.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/ResponseAsList.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/ResponseAsList.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/ResponseAsList.java:9: error: cannot find symbol
+@XmlRootElement
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/ResponseAsList.java:10: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/ResponseAsList.java:10: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+6 errors
+src/main/java/com/sorald/MainM.java:5: error: cannot find symbol
+        GuiM gui = new GuiM();
+        ^
+  symbol:   class GuiM
+  location: class MainM
+src/main/java/com/sorald/MainM.java:5: error: cannot find symbol
+        GuiM gui = new GuiM();
+                       ^
+  symbol:   class GuiM
+  location: class MainM
+2 errors
+src/main/java/com/sorald/WantedClass.java:6: error: cannot find symbol
+    Coords firstCoordinates;
+    ^
+  symbol:   class Coords
+  location: class WantedClass
+src/main/java/com/sorald/WantedClass.java:7: error: cannot find symbol
+    Coords secondCoordinates;
+    ^
+  symbol:   class Coords
+  location: class WantedClass
+2 errors
+src/main/java/com/sorald/ConvertObjToXML.java:7: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBContext;
+                     ^
+src/main/java/com/sorald/ConvertObjToXML.java:8: error: package javax.xml.bind does not exist
+import javax.xml.bind.Marshaller;
+                     ^
+src/main/java/com/sorald/ConvertObjToXML.java:23: error: cannot find symbol
+    Customer c = new Customer();
+    ^
+  symbol:   class Customer
+  location: class ConvertObjToXML
+src/main/java/com/sorald/ConvertObjToXML.java:23: error: cannot find symbol
+    Customer c = new Customer();
+                     ^
+  symbol:   class Customer
+  location: class ConvertObjToXML
+src/main/java/com/sorald/ConvertObjToXML.java:32: error: cannot find symbol
+    JAXBContext jaxbContext = JAXBContext.newInstance(Customer.class);
+    ^
+  symbol:   class JAXBContext
+  location: class ConvertObjToXML
+src/main/java/com/sorald/ConvertObjToXML.java:32: error: cannot find symbol
+    JAXBContext jaxbContext = JAXBContext.newInstance(Customer.class);
+                                                      ^
+  symbol:   class Customer
+  location: class ConvertObjToXML
+src/main/java/com/sorald/ConvertObjToXML.java:32: error: cannot find symbol
+    JAXBContext jaxbContext = JAXBContext.newInstance(Customer.class);
+                              ^
+  symbol:   variable JAXBContext
+  location: class ConvertObjToXML
+src/main/java/com/sorald/ConvertObjToXML.java:33: error: cannot find symbol
+    Marshaller jaxbMarshaller = jaxbContext.createMarshaller();
+    ^
+  symbol:   class Marshaller
+  location: class ConvertObjToXML
+src/main/java/com/sorald/ConvertObjToXML.java:34: error: cannot find symbol
+    jaxbMarshaller.setProperty(Marshaller.JAXB_FORMATTED_OUTPUT, true);
+                               ^
+  symbol:   variable Marshaller
+  location: class ConvertObjToXML
+9 errors
+src/main/java/com/sorald/StartUpLocation.java:24: error: package javafx.geometry does not exist
+import javafx.geometry.Rectangle2D;
+                      ^
+src/main/java/com/sorald/StartUpLocation.java:25: error: package javafx.stage does not exist
+import javafx.stage.Screen;
+                   ^
+src/main/java/com/sorald/StartUpLocation.java:58: error: cannot find symbol
+            List<Screen> screens = Screen.getScreens();
+                 ^
+  symbol:   class Screen
+  location: class StartUpLocation
+src/main/java/com/sorald/StartUpLocation.java:58: error: cannot find symbol
+            List<Screen> screens = Screen.getScreens();
+                                   ^
+  symbol:   variable Screen
+  location: class StartUpLocation
+src/main/java/com/sorald/StartUpLocation.java:61: error: cannot find symbol
+                Rectangle2D screenBounds;
+                ^
+  symbol:   class Rectangle2D
+  location: class StartUpLocation
+src/main/java/com/sorald/StartUpLocation.java:63: error: cannot find symbol
+                for (Screen screen : screens) {
+                     ^
+  symbol:   class Screen
+  location: class StartUpLocation
+6 errors
+src/main/java/com/sorald/StatsPrinter.java:11: error: cannot find symbol
+    public static void printStatistics(HashMap<String, List<ShoppingEntry>> shoppingList) {
+                                                            ^
+  symbol:   class ShoppingEntry
+  location: class StatsPrinter
+src/main/java/com/sorald/StatsPrinter.java:17: error: cannot find symbol
+    private static void printNuumberOfItems(HashMap<String, List<ShoppingEntry>> shoppingList) {
+                                                                 ^
+  symbol:   class ShoppingEntry
+  location: class StatsPrinter
+src/main/java/com/sorald/StatsPrinter.java:21: error: cannot find symbol
+    private static void printLargestValue(HashMap<String, List<ShoppingEntry>> shoppingList) {
+                                                               ^
+  symbol:   class ShoppingEntry
+  location: class StatsPrinter
+src/main/java/com/sorald/StatsPrinter.java:37: error: cannot find symbol
+    private static void printLargestAverage(HashMap<String, List<ShoppingEntry>> shoppingList) {
+                                                                 ^
+  symbol:   class ShoppingEntry
+  location: class StatsPrinter
+src/main/java/com/sorald/StatsPrinter.java:26: error: cannot find symbol
+            for(ShoppingEntry entry : shoppingList.get(keyValue)) {
+                ^
+  symbol:   class ShoppingEntry
+  location: class StatsPrinter
+src/main/java/com/sorald/StatsPrinter.java:44: error: cannot find symbol
+            for(ShoppingEntry entry : shoppingList.get(keyValue)) {
+                ^
+  symbol:   class ShoppingEntry
+  location: class StatsPrinter
+6 errors
+src/main/java/com/sorald/C231770.java:3: error: cannot find symbol
+    string Username;
+    ^
+  symbol:   class string
+  location: class Model
+src/main/java/com/sorald/C231770.java:4: error: cannot find symbol
+    DateTime LastReceive;
+    ^
+  symbol:   class DateTime
+  location: class Model
+2 errors
+src/main/java/com/sorald/Stat.java:26: error: class JavaTest is public, should be declared in a file named JavaTest.java
+public class JavaTest {
+       ^
+1 error
+src/main/java/com/sorald/GlobalVar.java:2: error: cannot find symbol
+public class GlobalVar extends Application{
+                               ^
+  symbol: class Application
+1 error
+src/main/java/com/sorald/GetEntries.java:7: error: cannot find symbol
+    private List<Entries> entries;
+                 ^
+  symbol:   class Entries
+  location: class GetEntries
+src/main/java/com/sorald/GetEntries.java:9: error: cannot find symbol
+    public List<Entries> getEntries(){
+                ^
+  symbol:   class Entries
+  location: class GetEntries
+src/main/java/com/sorald/GetEntries.java:12: error: cannot find symbol
+    public void setEntries(List<Entries> entries){
+                                ^
+  symbol:   class Entries
+  location: class GetEntries
+3 errors
+src/main/java/com/sorald/Sales.java:10: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/Sales.java:11: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/Sales.java:12: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Sales.java:13: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/Sales.java:14: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/Sales.java:16: error: cannot find symbol
+@XmlRootElement(name="database")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/Sales.java:17: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/Sales.java:21: error: cannot find symbol
+List<Product> products;
+     ^
+  symbol:   class Product
+  location: class Sales
+src/main/java/com/sorald/Sales.java:34: error: cannot find symbol
+public List<Product> getProducts() {
+            ^
+  symbol:   class Product
+  location: class Sales
+src/main/java/com/sorald/Sales.java:38: error: cannot find symbol
+public void setProducts(List<Product> products) {
+                             ^
+  symbol:   class Product
+  location: class Sales
+src/main/java/com/sorald/Sales.java:17: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/Sales.java:20: error: cannot find symbol
+@XmlElement(name="table")
+ ^
+  symbol:   class XmlElement
+  location: class Sales
+src/main/java/com/sorald/Sales.java:23: error: cannot find symbol
+@XmlAttribute(name="names")
+ ^
+  symbol:   class XmlAttribute
+  location: class Sales
+13 errors
+src/main/java/com/sorald/calc.java:12: error: class Calc is public, should be declared in a file named Calc.java
+public class Calc {
+       ^
+1 error
+src/main/java/com/sorald/User.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/User.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/User.java:8: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/User.java:9: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/User.java:10: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlType;
+                                ^
+src/main/java/com/sorald/User.java:11: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/User.java:12: error: cannot find symbol
+@XmlType(name = "", propOrder = {
+ ^
+  symbol: class XmlType
+src/main/java/com/sorald/User.java:17: error: cannot find symbol
+@XmlRootElement(name = "user")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/User.java:54: error: cannot find symbol
+    @XmlAccessorType(XmlAccessType.FIELD)
+     ^
+  symbol:   class XmlAccessorType
+  location: class User
+src/main/java/com/sorald/User.java:55: error: cannot find symbol
+    @XmlType(name = "", propOrder = {
+     ^
+  symbol:   class XmlType
+  location: class User
+src/main/java/com/sorald/User.java:71: error: cannot find symbol
+        @XmlAccessorType(XmlAccessType.FIELD)
+         ^
+  symbol:   class XmlAccessorType
+  location: class Vaddresses
+src/main/java/com/sorald/User.java:72: error: cannot find symbol
+        @XmlType(name = "", propOrder = {
+         ^
+  symbol:   class XmlType
+  location: class Vaddresses
+src/main/java/com/sorald/User.java:11: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/User.java:21: error: cannot find symbol
+    @XmlElement(required = true)
+     ^
+  symbol:   class XmlElement
+  location: class User
+src/main/java/com/sorald/User.java:54: error: cannot find symbol
+    @XmlAccessorType(XmlAccessType.FIELD)
+                     ^
+  symbol:   variable XmlAccessType
+  location: class User
+src/main/java/com/sorald/User.java:23: error: cannot find symbol
+    @XmlElement(required = true)
+     ^
+  symbol:   class XmlElement
+  location: class User
+src/main/java/com/sorald/User.java:71: error: cannot find symbol
+        @XmlAccessorType(XmlAccessType.FIELD)
+                         ^
+  symbol:   variable XmlAccessType
+  location: class Vaddresses
+src/main/java/com/sorald/User.java:60: error: cannot find symbol
+        @XmlElement(required = true)
+         ^
+  symbol:   class XmlElement
+  location: class Vaddresses
+src/main/java/com/sorald/User.java:77: error: cannot find symbol
+            @XmlElement(required = true)
+             ^
+  symbol:   class XmlElement
+  location: class Address
+19 errors
+src/main/java/com/sorald/C233235.java:2: error: MyNumber is not abstract and does not override abstract method doubleValue() in Number
+class MyNumber extends Number{
+^
+1 error
+src/main/java/com/sorald/MetaTarget.java:3: error: cannot find symbol
+    private Target target;
+            ^
+  symbol:   class Target
+  location: class MetaTarget
+src/main/java/com/sorald/MetaTarget.java:5: error: cannot find symbol
+    public Target getTarget() {
+           ^
+  symbol:   class Target
+  location: class MetaTarget
+src/main/java/com/sorald/MetaTarget.java:9: error: cannot find symbol
+    public void setTarget(Target target) {
+                          ^
+  symbol:   class Target
+  location: class MetaTarget
+3 errors
+src/main/java/com/sorald/ShowJFXWindow.java:4: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/ShowJFXWindow.java:5: error: package javafx.application does not exist
+import javafx.application.Platform;
+                         ^
+src/main/java/com/sorald/ShowJFXWindow.java:6: error: package javafx.embed.swing does not exist
+import javafx.embed.swing.JFXPanel;
+                         ^
+src/main/java/com/sorald/ShowJFXWindow.java:7: error: package javafx.event does not exist
+import javafx.event.ActionEvent;
+                   ^
+src/main/java/com/sorald/ShowJFXWindow.java:8: error: package javafx.event does not exist
+import javafx.event.EventHandler;
+                   ^
+src/main/java/com/sorald/ShowJFXWindow.java:9: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/ShowJFXWindow.java:10: error: package javafx.scene.control does not exist
+import javafx.scene.control.Button;
+                           ^
+src/main/java/com/sorald/ShowJFXWindow.java:11: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.StackPane;
+                          ^
+src/main/java/com/sorald/ShowJFXWindow.java:12: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/ShowJFXWindow.java:20: error: cannot find symbol
+        JFXPanel fxPanel = new JFXPanel();
+        ^
+  symbol:   class JFXPanel
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:20: error: cannot find symbol
+        JFXPanel fxPanel = new JFXPanel();
+                               ^
+  symbol:   class JFXPanel
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:30: error: cannot find symbol
+        Platform.runLater(new Runnable() {
+        ^
+  symbol:   variable Platform
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:39: error: cannot find symbol
+        Button btn = new Button();
+        ^
+  symbol:   class Button
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:39: error: cannot find symbol
+        Button btn = new Button();
+                         ^
+  symbol:   class Button
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:41: error: cannot find symbol
+        btn.setOnAction(new EventHandler<ActionEvent>() {
+                            ^
+  symbol:   class EventHandler
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:41: error: cannot find symbol
+        btn.setOnAction(new EventHandler<ActionEvent>() {
+                                         ^
+  symbol:   class ActionEvent
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:44: error: cannot find symbol
+            public void handle(ActionEvent event) {
+                               ^
+  symbol: class ActionEvent
+src/main/java/com/sorald/ShowJFXWindow.java:43: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+src/main/java/com/sorald/ShowJFXWindow.java:49: error: cannot find symbol
+        StackPane root = new StackPane();
+        ^
+  symbol:   class StackPane
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:49: error: cannot find symbol
+        StackPane root = new StackPane();
+                             ^
+  symbol:   class StackPane
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:52: error: cannot find symbol
+        Scene scene = new Scene(root, 300, 250);
+        ^
+  symbol:   class Scene
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:52: error: cannot find symbol
+        Scene scene = new Scene(root, 300, 250);
+                          ^
+  symbol:   class Scene
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:53: error: cannot find symbol
+        Stage stage = new Stage();
+        ^
+  symbol:   class Stage
+  location: class ShowJFXWindow
+src/main/java/com/sorald/ShowJFXWindow.java:53: error: cannot find symbol
+        Stage stage = new Stage();
+                          ^
+  symbol:   class Stage
+  location: class ShowJFXWindow
+24 errors
+src/main/java/com/sorald/FXMLTest.java:7: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/FXMLTest.java:8: error: package javafx.fxml does not exist
+import javafx.fxml.FXMLLoader;
+                  ^
+src/main/java/com/sorald/FXMLTest.java:9: error: package javafx.scene does not exist
+import javafx.scene.Parent;
+                   ^
+src/main/java/com/sorald/FXMLTest.java:10: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/FXMLTest.java:11: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/FXMLTest.java:13: error: cannot find symbol
+public class FXMLTest extends Application {
+                              ^
+  symbol: class Application
+src/main/java/com/sorald/FXMLTest.java:20: error: cannot find symbol
+    public void start(Stage stage) throws Exception {
+                      ^
+  symbol:   class Stage
+  location: class FXMLTest
+src/main/java/com/sorald/FXMLTest.java:16: error: cannot find symbol
+        Application.launch(FXMLTest.class, args);
+        ^
+  symbol:   variable Application
+  location: class FXMLTest
+src/main/java/com/sorald/FXMLTest.java:19: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/FXMLTest.java:22: error: cannot find symbol
+        Parent root = FXMLLoader.load(fxmlURL);
+        ^
+  symbol:   class Parent
+  location: class FXMLTest
+src/main/java/com/sorald/FXMLTest.java:22: error: cannot find symbol
+        Parent root = FXMLLoader.load(fxmlURL);
+                      ^
+  symbol:   variable FXMLLoader
+  location: class FXMLTest
+src/main/java/com/sorald/FXMLTest.java:25: error: cannot find symbol
+        Scene myScene = new Scene(root, 300, 275);
+        ^
+  symbol:   class Scene
+  location: class FXMLTest
+src/main/java/com/sorald/FXMLTest.java:25: error: cannot find symbol
+        Scene myScene = new Scene(root, 300, 275);
+                            ^
+  symbol:   class Scene
+  location: class FXMLTest
+13 errors
+src/main/java/com/sorald/ReflectionTest.java:31: error: cannot find symbol
+        SimpleClass s = new SimpleClass();
+        ^
+  symbol:   class SimpleClass
+  location: class ReflectionTest
+src/main/java/com/sorald/ReflectionTest.java:31: error: cannot find symbol
+        SimpleClass s = new SimpleClass();
+                            ^
+  symbol:   class SimpleClass
+  location: class ReflectionTest
+2 errors
+src/main/java/com/sorald/EnclosingClass.java:2: error: class EnclosingClass$1 is public, should be declared in a file named EnclosingClass$1.java
+public class EnclosingClass$1 extends Thread {
+       ^
+1 error
+src/main/java/com/sorald/Bar.java:9: error: cannot find symbol
+    public void barOne(Foo foo) {
+                       ^
+  symbol:   class Foo
+  location: class Bar
+1 error
+src/main/java/com/sorald/C54738.java:2: error: cannot find symbol
+class MyAppApplication extends Application {
+                               ^
+  symbol: class Application
+1 error
+src/main/java/com/sorald/Point3D.java:2: error: cannot find symbol
+public class Point3D extends Point2D{
+                             ^
+  symbol: class Point2D
+1 error
+src/main/java/com/sorald/C287759.java:3: error: cannot find symbol
+    Point start;
+    ^
+  symbol:   class Point
+  location: class Segment
+src/main/java/com/sorald/C287759.java:4: error: cannot find symbol
+    Point end;
+    ^
+  symbol:   class Point
+  location: class Segment
+2 errors
+src/main/java/com/sorald/JsonResponse.java:8: error: cannot find symbol
+Atributos atributos;// Attributos class handles the data in atributos obj from the json . The variable name of Attributos should be same as the json objects ie atributos
+^
+  symbol:   class Atributos
+  location: class JsonResponse
+src/main/java/com/sorald/JsonResponse.java:10: error: cannot find symbol
+ArrayList<ElementosObj>elementos=null;//elementos is a array which hold some datas  ,so make a class ElementosObj to handle the data in the  elementos array.
+^
+  symbol:   class ArrayList
+  location: class JsonResponse
+src/main/java/com/sorald/JsonResponse.java:10: error: cannot find symbol
+ArrayList<ElementosObj>elementos=null;//elementos is a array which hold some datas  ,so make a class ElementosObj to handle the data in the  elementos array.
+          ^
+  symbol:   class ElementosObj
+  location: class JsonResponse
+3 errors
+src/main/java/com/sorald/Battle.java:7: error: cannot find symbol
+    public Battle (Attacker attacker, Defender defender) {
+                   ^
+  symbol:   class Attacker
+  location: class Battle
+src/main/java/com/sorald/Battle.java:7: error: cannot find symbol
+    public Battle (Attacker attacker, Defender defender) {
+                                      ^
+  symbol:   class Defender
+  location: class Battle
+2 errors
+src/main/java/com/sorald/Legitimate.java:4: error: cannot find symbol
+        Service service = Service.getService();
+        ^
+  symbol:   class Service
+  location: class Legitimate
+src/main/java/com/sorald/Legitimate.java:4: error: cannot find symbol
+        Service service = Service.getService();
+                          ^
+  symbol:   variable Service
+  location: class Legitimate
+src/main/java/com/sorald/Legitimate.java:5: error: cannot find symbol
+        RealService real = (RealService) service;
+        ^
+  symbol:   class RealService
+  location: class Legitimate
+src/main/java/com/sorald/Legitimate.java:5: error: cannot find symbol
+        RealService real = (RealService) service;
+                            ^
+  symbol:   class RealService
+  location: class Legitimate
+4 errors
+src/main/java/com/sorald/NewPerson.java:14: error: cannot find symbol
+    private NewFamilyTree familyTree;
+            ^
+  symbol:   class NewFamilyTree
+  location: class NewPerson
+src/main/java/com/sorald/NewPerson.java:17: error: cannot find symbol
+    public NewPerson(NewFamilyTree familyTree) {
+                     ^
+  symbol:   class NewFamilyTree
+  location: class NewPerson
+2 errors
+src/main/java/com/sorald/Foo.java:9: error: cannot find symbol
+    public void fooOne(Bar bar) {
+                       ^
+  symbol:   class Bar
+  location: class Foo
+1 error
+src/main/java/com/sorald/Topic5T6.java:5: error: package org.omg.CORBA does not exist
+import org.omg.CORBA.PUBLIC_MEMBER;
+                    ^
+Note: src/main/java/com/sorald/Topic5T6.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 error
+src/main/java/com/sorald/ObjectFactory.java:2: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBElement;
+                     ^
+src/main/java/com/sorald/ObjectFactory.java:6: error: cannot find symbol
+@XmlRegistry
+ ^
+  symbol: class XmlRegistry
+src/main/java/com/sorald/ObjectFactory.java:10: error: cannot find symbol
+    public JAXBElement<String> createDocument(String value) {
+           ^
+  symbol:   class JAXBElement
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:15: error: cannot find symbol
+    public JAXBElement<String> createText(String value) {
+           ^
+  symbol:   class JAXBElement
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:20: error: cannot find symbol
+    public JAXBElement<String> createItem(String value) {
+           ^
+  symbol:   class JAXBElement
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:3: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.*;
+^
+src/main/java/com/sorald/ObjectFactory.java:9: error: cannot find symbol
+    @XmlElementDecl(name="DOCUMENT")
+     ^
+  symbol:   class XmlElementDecl
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:14: error: cannot find symbol
+    @XmlElementDecl(name="TEXT")
+     ^
+  symbol:   class XmlElementDecl
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:19: error: cannot find symbol
+    @XmlElementDecl(name="ITEM")
+     ^
+  symbol:   class XmlElementDecl
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:11: error: cannot find symbol
+        return new JAXBElement<String>(new QName("DOCUMENT"), String.class, value);
+                   ^
+  symbol:   class JAXBElement
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:16: error: cannot find symbol
+        return new JAXBElement<String>(new QName("TEXT"), String.class, value);
+                   ^
+  symbol:   class JAXBElement
+  location: class ObjectFactory
+src/main/java/com/sorald/ObjectFactory.java:21: error: cannot find symbol
+        return new JAXBElement<String>(new QName("ITEM"), String.class, value);
+                   ^
+  symbol:   class JAXBElement
+  location: class ObjectFactory
+12 errors
+src/main/java/com/sorald/LineSub.java:3: error: cannot find symbol
+    Point begin;
+    ^
+  symbol:   class Point
+  location: class LineSub
+src/main/java/com/sorald/LineSub.java:4: error: cannot find symbol
+    Point end;
+    ^
+  symbol:   class Point
+  location: class LineSub
+src/main/java/com/sorald/LineSub.java:5: error: cannot find symbol
+    public LineSub(Point begin, Point end) {
+                   ^
+  symbol:   class Point
+  location: class LineSub
+src/main/java/com/sorald/LineSub.java:5: error: cannot find symbol
+    public LineSub(Point begin, Point end) {
+                                ^
+  symbol:   class Point
+  location: class LineSub
+4 errors
+src/main/java/com/sorald/MainFrame.java:8: error: class mainFrame is public, should be declared in a file named mainFrame.java
+public class mainFrame extends JFrame implements KeyListener{
+       ^
+src/main/java/com/sorald/MainFrame.java:9: error: cannot find symbol
+    private mainDraw draw;
+            ^
+  symbol:   class mainDraw
+  location: class mainFrame
+src/main/java/com/sorald/MainFrame.java:31: error: cannot find symbol
+        this.draw=new mainDraw();
+                      ^
+  symbol:   class mainDraw
+  location: class mainFrame
+3 errors
+src/main/java/com/sorald/ContextMenuDemo.java:4: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/ContextMenuDemo.java:5: error: package javafx.event does not exist
+import javafx.event.ActionEvent;
+                   ^
+src/main/java/com/sorald/ContextMenuDemo.java:6: error: package javafx.event does not exist
+import javafx.event.EventHandler;
+                   ^
+src/main/java/com/sorald/ContextMenuDemo.java:7: error: package javafx.scene does not exist
+import javafx.scene.Group;
+                   ^
+src/main/java/com/sorald/ContextMenuDemo.java:8: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/ContextMenuDemo.java:9: error: package javafx.scene.control does not exist
+import javafx.scene.control.ContextMenu;
+                           ^
+src/main/java/com/sorald/ContextMenuDemo.java:10: error: package javafx.scene.control does not exist
+import javafx.scene.control.MenuItem;
+                           ^
+src/main/java/com/sorald/ContextMenuDemo.java:11: error: package javafx.scene.input does not exist
+import javafx.scene.input.MouseButton;
+                         ^
+src/main/java/com/sorald/ContextMenuDemo.java:12: error: package javafx.scene.input does not exist
+import javafx.scene.input.MouseEvent;
+                         ^
+src/main/java/com/sorald/ContextMenuDemo.java:13: error: package javafx.scene.paint does not exist
+import javafx.scene.paint.Color;
+                         ^
+src/main/java/com/sorald/ContextMenuDemo.java:14: error: package javafx.scene.shape does not exist
+import javafx.scene.shape.Rectangle;
+                         ^
+src/main/java/com/sorald/ContextMenuDemo.java:15: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/ContextMenuDemo.java:17: error: cannot find symbol
+public class ContextMenuDemo extends Application {
+                                     ^
+  symbol: class Application
+src/main/java/com/sorald/ContextMenuDemo.java:20: error: cannot find symbol
+    public void start(Stage primaryStage) {
+                      ^
+  symbol:   class Stage
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:19: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/ContextMenuDemo.java:22: error: cannot find symbol
+        final ContextMenu cm = new ContextMenu();
+              ^
+  symbol:   class ContextMenu
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:22: error: cannot find symbol
+        final ContextMenu cm = new ContextMenu();
+                                   ^
+  symbol:   class ContextMenu
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:23: error: cannot find symbol
+        cm.addEventFilter(MouseEvent.MOUSE_RELEASED, new EventHandler<MouseEvent>() {
+                          ^
+  symbol:   variable MouseEvent
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:23: error: cannot find symbol
+        cm.addEventFilter(MouseEvent.MOUSE_RELEASED, new EventHandler<MouseEvent>() {
+                                                         ^
+  symbol:   class EventHandler
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:23: error: cannot find symbol
+        cm.addEventFilter(MouseEvent.MOUSE_RELEASED, new EventHandler<MouseEvent>() {
+                                                                      ^
+  symbol:   class MouseEvent
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:25: error: cannot find symbol
+            public void handle(MouseEvent event) {
+                               ^
+  symbol: class MouseEvent
+src/main/java/com/sorald/ContextMenuDemo.java:24: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+src/main/java/com/sorald/ContextMenuDemo.java:26: error: cannot find symbol
+                if (event.getButton() == MouseButton.SECONDARY) {
+                                         ^
+  symbol: variable MouseButton
+src/main/java/com/sorald/ContextMenuDemo.java:32: error: cannot find symbol
+        cm.setOnAction(new EventHandler<ActionEvent>() {
+                           ^
+  symbol:   class EventHandler
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:32: error: cannot find symbol
+        cm.setOnAction(new EventHandler<ActionEvent>() {
+                                        ^
+  symbol:   class ActionEvent
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:34: error: cannot find symbol
+            public void handle(ActionEvent event) {
+                               ^
+  symbol: class ActionEvent
+src/main/java/com/sorald/ContextMenuDemo.java:33: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+src/main/java/com/sorald/ContextMenuDemo.java:36: error: cannot find symbol
+                        ((MenuItem)event.getTarget()).getText());
+                          ^
+  symbol: class MenuItem
+src/main/java/com/sorald/ContextMenuDemo.java:40: error: cannot find symbol
+        MenuItem menuItem1 = new MenuItem("line 1");
+        ^
+  symbol:   class MenuItem
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:40: error: cannot find symbol
+        MenuItem menuItem1 = new MenuItem("line 1");
+                                 ^
+  symbol:   class MenuItem
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:41: error: cannot find symbol
+        MenuItem menuItem2 = new MenuItem("line 2");
+        ^
+  symbol:   class MenuItem
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:41: error: cannot find symbol
+        MenuItem menuItem2 = new MenuItem("line 2");
+                                 ^
+  symbol:   class MenuItem
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:42: error: cannot find symbol
+        MenuItem menuItem3 = new MenuItem("line 3");
+        ^
+  symbol:   class MenuItem
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:42: error: cannot find symbol
+        MenuItem menuItem3 = new MenuItem("line 3");
+                                 ^
+  symbol:   class MenuItem
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:46: error: cannot find symbol
+        final Rectangle rectangle = new Rectangle(70, 70, Color.TAN);
+              ^
+  symbol:   class Rectangle
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:46: error: cannot find symbol
+        final Rectangle rectangle = new Rectangle(70, 70, Color.TAN);
+                                        ^
+  symbol:   class Rectangle
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:46: error: cannot find symbol
+        final Rectangle rectangle = new Rectangle(70, 70, Color.TAN);
+                                                          ^
+  symbol:   variable Color
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:47: error: cannot find symbol
+        rectangle.addEventHandler(MouseEvent.MOUSE_CLICKED, new EventHandler<MouseEvent>() {
+                                  ^
+  symbol:   variable MouseEvent
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:47: error: cannot find symbol
+        rectangle.addEventHandler(MouseEvent.MOUSE_CLICKED, new EventHandler<MouseEvent>() {
+                                                                ^
+  symbol:   class EventHandler
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:47: error: cannot find symbol
+        rectangle.addEventHandler(MouseEvent.MOUSE_CLICKED, new EventHandler<MouseEvent>() {
+                                                                             ^
+  symbol:   class MouseEvent
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:49: error: cannot find symbol
+            public void handle(MouseEvent e) {
+                               ^
+  symbol: class MouseEvent
+src/main/java/com/sorald/ContextMenuDemo.java:48: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+src/main/java/com/sorald/ContextMenuDemo.java:50: error: cannot find symbol
+                if (e.getButton() == MouseButton.SECONDARY) {
+                                     ^
+  symbol: variable MouseButton
+src/main/java/com/sorald/ContextMenuDemo.java:58: error: cannot find symbol
+        Group root = new Group();
+        ^
+  symbol:   class Group
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:58: error: cannot find symbol
+        Group root = new Group();
+                         ^
+  symbol:   class Group
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:60: error: cannot find symbol
+        Scene scene = new Scene(root, 350, 250);
+        ^
+  symbol:   class Scene
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:60: error: cannot find symbol
+        Scene scene = new Scene(root, 350, 250);
+                          ^
+  symbol:   class Scene
+  location: class ContextMenuDemo
+src/main/java/com/sorald/ContextMenuDemo.java:66: error: cannot find symbol
+        launch(args);
+        ^
+  symbol:   method launch(String[])
+  location: class ContextMenuDemo
+48 errors
+src/main/java/com/sorald/CheckBoxTreeItemExt.java:2: error: package javafx.beans.property does not exist
+import javafx.beans.property.SimpleBooleanProperty;
+                            ^
+src/main/java/com/sorald/CheckBoxTreeItemExt.java:3: error: package javafx.scene.control does not exist
+import javafx.scene.control.CheckBoxTreeItem;
+                           ^
+src/main/java/com/sorald/CheckBoxTreeItemExt.java:6: error: cannot find symbol
+public class CheckBoxTreeItemExt<T> extends CheckBoxTreeItem<T>
+                                            ^
+  symbol: class CheckBoxTreeItem
+src/main/java/com/sorald/CheckBoxTreeItemExt.java:8: error: cannot find symbol
+    public SimpleBooleanProperty disabledProperty = new SimpleBooleanProperty(false);
+           ^
+  symbol:   class SimpleBooleanProperty
+  location: class CheckBoxTreeItemExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeItemExt
+src/main/java/com/sorald/CheckBoxTreeItemExt.java:8: error: cannot find symbol
+    public SimpleBooleanProperty disabledProperty = new SimpleBooleanProperty(false);
+                                                        ^
+  symbol:   class SimpleBooleanProperty
+  location: class CheckBoxTreeItemExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeItemExt
+5 errors
+src/main/java/com/sorald/AClass.java:20: error: class AnEnhancedClass is public, should be declared in a file named AnEnhancedClass.java
+public class AnEnhancedClass extends AClass {
+       ^
+1 error
+src/main/java/com/sorald/C134791.java:5: error: cannot find symbol
+  string aString;
+  ^
+  symbol:   class string
+  location: class MyStructure
+src/main/java/com/sorald/C134791.java:9: error: cannot find symbol
+  public MyStructure(int inInt, double inDouble, string inString){
+                                                 ^
+  symbol:   class string
+  location: class MyStructure
+2 errors
+src/main/java/com/sorald/Soapy2.java:4: error: package javax.xml.soap does not exist
+import javax.xml.soap.MessageFactory;
+                     ^
+src/main/java/com/sorald/Soapy2.java:5: error: package javax.xml.soap does not exist
+import javax.xml.soap.SOAPMessage;
+                     ^
+src/main/java/com/sorald/Soapy2.java:16: error: cannot find symbol
+        SOAPMessage response = MessageFactory.newInstance().createMessage(null, connection.getInputStream());
+        ^
+  symbol:   class SOAPMessage
+  location: class Soapy2
+src/main/java/com/sorald/Soapy2.java:16: error: cannot find symbol
+        SOAPMessage response = MessageFactory.newInstance().createMessage(null, connection.getInputStream());
+                               ^
+  symbol:   variable MessageFactory
+  location: class Soapy2
+4 errors
+src/main/java/com/sorald/BlahBlah.java:5: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/BlahBlah.java:6: error: package javafx.event does not exist
+import javafx.event.ActionEvent;
+                   ^
+src/main/java/com/sorald/BlahBlah.java:7: error: package javafx.event does not exist
+import javafx.event.EventHandler;
+                   ^
+src/main/java/com/sorald/BlahBlah.java:8: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/BlahBlah.java:9: error: package javafx.scene.control does not exist
+import javafx.scene.control.Button;
+                           ^
+src/main/java/com/sorald/BlahBlah.java:10: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.StackPane;
+                          ^
+src/main/java/com/sorald/BlahBlah.java:11: error: package javafx.stage does not exist
+import javafx.stage.FileChooser;
+                   ^
+src/main/java/com/sorald/BlahBlah.java:12: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/BlahBlah.java:14: error: cannot find symbol
+public class BlahBlah extends Application {
+                              ^
+  symbol: class Application
+src/main/java/com/sorald/BlahBlah.java:17: error: cannot find symbol
+    public void start(Stage primaryStage) {
+                      ^
+  symbol:   class Stage
+  location: class BlahBlah
+src/main/java/com/sorald/BlahBlah.java:16: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/BlahBlah.java:18: error: cannot find symbol
+        StackPane root = new StackPane();
+        ^
+  symbol:   class StackPane
+  location: class BlahBlah
+src/main/java/com/sorald/BlahBlah.java:18: error: cannot find symbol
+        StackPane root = new StackPane();
+                             ^
+  symbol:   class StackPane
+  location: class BlahBlah
+src/main/java/com/sorald/BlahBlah.java:22: error: cannot find symbol
+        FileChooser fileChooser = new FileChooser();
+        ^
+  symbol:   class FileChooser
+  location: class BlahBlah
+src/main/java/com/sorald/BlahBlah.java:22: error: cannot find symbol
+        FileChooser fileChooser = new FileChooser();
+                                      ^
+  symbol:   class FileChooser
+  location: class BlahBlah
+src/main/java/com/sorald/BlahBlah.java:27: error: cannot find symbol
+        Scene scene = new Scene(root, 300, 250);
+        ^
+  symbol:   class Scene
+  location: class BlahBlah
+src/main/java/com/sorald/BlahBlah.java:27: error: cannot find symbol
+        Scene scene = new Scene(root, 300, 250);
+                          ^
+  symbol:   class Scene
+  location: class BlahBlah
+17 errors
+src/main/java/com/sorald/XMLBuilder.java:14: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBContext;
+                     ^
+src/main/java/com/sorald/XMLBuilder.java:15: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBException;
+                     ^
+src/main/java/com/sorald/XMLBuilder.java:16: error: package javax.xml.bind does not exist
+import javax.xml.bind.Marshaller;
+                     ^
+src/main/java/com/sorald/XMLBuilder.java:17: error: package javax.xml.bind does not exist
+import javax.xml.bind.Unmarshaller;
+                     ^
+src/main/java/com/sorald/XMLBuilder.java:22: error: cannot find symbol
+    Sales object = new Sales();
+    ^
+  symbol:   class Sales
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:22: error: cannot find symbol
+    Sales object = new Sales();
+                       ^
+  symbol:   class Sales
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:25: error: cannot find symbol
+    Product p1 = new Product();
+    ^
+  symbol:   class Product
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:25: error: cannot find symbol
+    Product p1 = new Product();
+                     ^
+  symbol:   class Product
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:26: error: cannot find symbol
+    Product p2 = new Product();
+    ^
+  symbol:   class Product
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:26: error: cannot find symbol
+    Product p2 = new Product();
+                     ^
+  symbol:   class Product
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:28: error: cannot find symbol
+    Column c1 = new Column();
+    ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:28: error: cannot find symbol
+    Column c1 = new Column();
+                    ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:29: error: cannot find symbol
+    Column c2 = new Column();
+    ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:29: error: cannot find symbol
+    Column c2 = new Column();
+                    ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:30: error: cannot find symbol
+    Column c3 = new Column();
+    ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:30: error: cannot find symbol
+    Column c3 = new Column();
+                    ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:38: error: cannot find symbol
+    List<Column> listColumn=new ArrayList<Column>();
+         ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:38: error: cannot find symbol
+    List<Column> listColumn=new ArrayList<Column>();
+                                          ^
+  symbol:   class Column
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:49: error: cannot find symbol
+    List<Product> list = new ArrayList<Product>();
+         ^
+  symbol:   class Product
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:49: error: cannot find symbol
+    List<Product> list = new ArrayList<Product>();
+                                       ^
+  symbol:   class Product
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:57: error: cannot find symbol
+    Sales salesAfterUnMarshal=(Sales)unmarshal(new StringReader(response), Sales.class);
+    ^
+  symbol:   class Sales
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:57: error: cannot find symbol
+    Sales salesAfterUnMarshal=(Sales)unmarshal(new StringReader(response), Sales.class);
+                               ^
+  symbol:   class Sales
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:57: error: cannot find symbol
+    Sales salesAfterUnMarshal=(Sales)unmarshal(new StringReader(response), Sales.class);
+                                                                           ^
+  symbol:   class Sales
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:70: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext
+        ^
+  symbol:   class JAXBContext
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:70: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext
+                                  ^
+  symbol:   variable JAXBContext
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:72: error: cannot find symbol
+        Marshaller jaxbMarshaller = jaxbContext.createMarshaller();
+        ^
+  symbol:   class Marshaller
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:76: error: cannot find symbol
+                .setProperty(Marshaller.JAXB_FORMATTED_OUTPUT,true);
+                             ^
+  symbol:   variable Marshaller
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:80: error: cannot find symbol
+    } catch (JAXBException jxbException) {
+             ^
+  symbol:   class JAXBException
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:89: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext.newInstance(clazz);
+        ^
+  symbol:   class JAXBContext
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:89: error: cannot find symbol
+        JAXBContext jaxbContext = JAXBContext.newInstance(clazz);
+                                  ^
+  symbol:   variable JAXBContext
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:90: error: cannot find symbol
+        Unmarshaller unmarshaller = jaxbContext.createUnmarshaller();
+        ^
+  symbol:   class Unmarshaller
+  location: class XMLBuilder
+src/main/java/com/sorald/XMLBuilder.java:93: error: cannot find symbol
+    } catch (JAXBException jxbException) {
+             ^
+  symbol:   class JAXBException
+  location: class XMLBuilder
+32 errors
+src/main/java/com/sorald/Controller.java:4: error: package javafx.beans.binding does not exist
+import javafx.beans.binding.Bindings;
+                           ^
+src/main/java/com/sorald/Controller.java:5: error: package javafx.beans.property does not exist
+import javafx.beans.property.IntegerProperty;
+                            ^
+src/main/java/com/sorald/Controller.java:6: error: package javafx.beans.property does not exist
+import javafx.beans.property.SimpleIntegerProperty;
+                            ^
+src/main/java/com/sorald/Controller.java:7: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/Controller.java:8: error: package javafx.scene.control does not exist
+import javafx.scene.control.Label;
+                           ^
+src/main/java/com/sorald/Controller.java:11: error: cannot find symbol
+    private final IntegerProperty counter = new SimpleIntegerProperty(1);
+                  ^
+  symbol:   class IntegerProperty
+  location: class Controller
+src/main/java/com/sorald/Controller.java:14: error: cannot find symbol
+    private Label label ;
+            ^
+  symbol:   class Label
+  location: class Controller
+src/main/java/com/sorald/Controller.java:13: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class Controller
+src/main/java/com/sorald/Controller.java:23: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class Controller
+src/main/java/com/sorald/Controller.java:28: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class Controller
+src/main/java/com/sorald/Controller.java:11: error: cannot find symbol
+    private final IntegerProperty counter = new SimpleIntegerProperty(1);
+                                                ^
+  symbol:   class SimpleIntegerProperty
+  location: class Controller
+src/main/java/com/sorald/Controller.java:17: error: cannot find symbol
+        label.textProperty().bind(Bindings.format("Count: %s", counter));
+                                  ^
+  symbol:   variable Bindings
+  location: class Controller
+12 errors
+src/main/java/com/sorald/MatrixUtil.java:11: error: cannot find symbol
+    public static Matrix transpose(Matrix matrix) {
+                                   ^
+  symbol:   class Matrix
+  location: class MatrixUtil
+src/main/java/com/sorald/MatrixUtil.java:11: error: cannot find symbol
+    public static Matrix transpose(Matrix matrix) {
+                  ^
+  symbol:   class Matrix
+  location: class MatrixUtil
+src/main/java/com/sorald/MatrixUtil.java:12: error: cannot find symbol
+        Matrix transposedMatrix = new Matrix(matrix.getNcols(), matrix.getNrows());
+        ^
+  symbol:   class Matrix
+  location: class MatrixUtil
+src/main/java/com/sorald/MatrixUtil.java:12: error: cannot find symbol
+        Matrix transposedMatrix = new Matrix(matrix.getNcols(), matrix.getNrows());
+                                      ^
+  symbol:   class Matrix
+  location: class MatrixUtil
+4 errors
+src/main/java/com/sorald/Column.java:8: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/Column.java:9: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/Column.java:10: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Column.java:11: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlValue;
+                                ^
+src/main/java/com/sorald/Column.java:12: error: package javax.xml.bind.annotation.adapters does not exist
+import javax.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
+                                         ^
+src/main/java/com/sorald/Column.java:14: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/Column.java:14: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/Column.java:16: error: cannot find symbol
+@XmlValue
+ ^
+  symbol:   class XmlValue
+  location: class Column
+src/main/java/com/sorald/Column.java:17: error: cannot find symbol
+@XmlJavaTypeAdapter(AdapterDATA.class)
+ ^
+  symbol:   class XmlJavaTypeAdapter
+  location: class Column
+src/main/java/com/sorald/Column.java:17: error: cannot find symbol
+@XmlJavaTypeAdapter(AdapterDATA.class)
+                    ^
+  symbol:   class AdapterDATA
+  location: class Column
+src/main/java/com/sorald/Column.java:28: error: cannot find symbol
+@XmlAttribute
+ ^
+  symbol:   class XmlAttribute
+  location: class Column
+11 errors
+src/main/java/com/sorald/FXMLExampleController.java:4: error: package javafx.event does not exist
+import javafx.event.ActionEvent;
+                   ^
+src/main/java/com/sorald/FXMLExampleController.java:5: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/FXMLExampleController.java:6: error: package javafx.scene.text does not exist
+import javafx.scene.text.Text;
+                        ^
+src/main/java/com/sorald/FXMLExampleController.java:9: error: cannot find symbol
+    @FXML private Text actiontarget;
+                  ^
+  symbol:   class Text
+  location: class FXMLExampleController
+src/main/java/com/sorald/FXMLExampleController.java:11: error: cannot find symbol
+    @FXML protected void handleSubmitButtonAction(ActionEvent event) {
+                                                  ^
+  symbol:   class ActionEvent
+  location: class FXMLExampleController
+src/main/java/com/sorald/FXMLExampleController.java:9: error: cannot find symbol
+    @FXML private Text actiontarget;
+     ^
+  symbol:   class FXML
+  location: class FXMLExampleController
+src/main/java/com/sorald/FXMLExampleController.java:11: error: cannot find symbol
+    @FXML protected void handleSubmitButtonAction(ActionEvent event) {
+     ^
+  symbol:   class FXML
+  location: class FXMLExampleController
+7 errors
+src/main/java/com/sorald/PointsTuple.java:4: error: cannot find symbol
+     public Point Point1;
+            ^
+  symbol:   class Point
+  location: class PointsTuple
+src/main/java/com/sorald/PointsTuple.java:5: error: cannot find symbol
+     public Point Point2;
+            ^
+  symbol:   class Point
+  location: class PointsTuple
+2 errors
+src/main/java/com/sorald/MainObject.java:4: error: cannot find symbol
+    private Data data;
+            ^
+  symbol:   class Data
+  location: class MainObject
+src/main/java/com/sorald/MainObject.java:12: error: cannot find symbol
+    public Data getData() {
+           ^
+  symbol:   class Data
+  location: class MainObject
+src/main/java/com/sorald/MainObject.java:15: error: cannot find symbol
+    public void setData(Data data) {
+                        ^
+  symbol:   class Data
+  location: class MainObject
+3 errors
+src/main/java/com/sorald/rectangle.java:2: error: class Rectangle is public, should be declared in a file named Rectangle.java
+public class Rectangle {
+       ^
+1 error
+src/main/java/com/sorald/FilterCharacters.java:19: error: cannot find symbol
+        ((AbstractDocument)tField.getDocument()).setDocumentFilter(new MyDocumentFilter());
+                                                                       ^
+  symbol:   class MyDocumentFilter
+  location: class FilterCharacters
+1 error
+src/main/java/com/sorald/MyGlobal.java:2: error: cannot find symbol
+public class MyGlobal extends Application {
+                              ^
+  symbol: class Application
+src/main/java/com/sorald/MyGlobal.java:3: error: cannot find symbol
+public ArrayList<String> selectedAppsPackageNames = new ArrayList<String>();
+       ^
+  symbol:   class ArrayList
+  location: class MyGlobal
+src/main/java/com/sorald/MyGlobal.java:3: error: cannot find symbol
+public ArrayList<String> selectedAppsPackageNames = new ArrayList<String>();
+                                                        ^
+  symbol:   class ArrayList
+  location: class MyGlobal
+3 errors
+src/main/java/com/sorald/Book.java:4: error: cannot find symbol
+public class Book extends Item {
+                          ^
+  symbol: class Item
+src/main/java/com/sorald/Book.java:11: error: cannot find symbol
+        return barcode;
+               ^
+  symbol:   variable barcode
+  location: class Book
+2 errors
+src/main/java/com/sorald/DataBaseConnector.java:5: error: cannot find symbol
+    private Connection dbConnection;
+            ^
+  symbol:   class Connection
+  location: class DataBaseConnector
+src/main/java/com/sorald/DataBaseConnector.java:18: error: cannot find symbol
+    public Connection getDbConnection() {
+           ^
+  symbol:   class Connection
+  location: class DataBaseConnector
+2 errors
+src/main/java/com/sorald/Tester.java:3: error: package staticimport.DataGen does not exist
+import static staticimport.DataGen.Options.*;
+                                  ^
+src/main/java/com/sorald/Tester.java:7: error: cannot find symbol
+        String k = DataGen.generateString(5, OPTION1 | OPTION2);
+                                             ^
+  symbol:   variable OPTION1
+  location: class Tester
+src/main/java/com/sorald/Tester.java:7: error: cannot find symbol
+        String k = DataGen.generateString(5, OPTION1 | OPTION2);
+                                                       ^
+  symbol:   variable OPTION2
+  location: class Tester
+src/main/java/com/sorald/Tester.java:7: error: cannot find symbol
+        String k = DataGen.generateString(5, OPTION1 | OPTION2);
+                   ^
+  symbol:   variable DataGen
+  location: class Tester
+4 errors
+src/main/java/com/sorald/Service.java:18: error: class RealService is public, should be declared in a file named RealService.java
+public class RealService extends Service {
+       ^
+1 error
+src/main/java/com/sorald/C201242.java:4: error: cannot find symbol
+   private Date fromDate;   
+           ^
+  symbol:   class Date
+  location: class Contract
+src/main/java/com/sorald/C201242.java:5: error: cannot find symbol
+   private Date endDate;    
+           ^
+  symbol:   class Date
+  location: class Contract
+2 errors
+src/main/java/com/sorald/PayTypeList.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/PayTypeList.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/PayTypeList.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/PayTypeList.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/PayTypeList.java:9: error: cannot find symbol
+@XmlRootElement(name="payTypeList")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/PayTypeList.java:10: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/PayTypeList.java:10: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/PayTypeList.java:13: error: cannot find symbol
+    @XmlElement
+     ^
+  symbol:   class XmlElement
+  location: class PayTypeList
+8 errors
+src/main/java/com/sorald/JavaFX_DatePicker.java:11: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:12: error: package javafx.beans.value does not exist
+import javafx.beans.value.ChangeListener;
+                         ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:13: error: package javafx.beans.value does not exist
+import javafx.beans.value.ObservableValue;
+                         ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:14: error: package javafx.event does not exist
+import javafx.event.Event;
+                   ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:15: error: package javafx.event does not exist
+import javafx.event.EventHandler;
+                   ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:16: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:17: error: package javafx.scene.control does not exist
+import javafx.scene.control.Button;
+                           ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:18: error: package javafx.scene.control does not exist
+import javafx.scene.control.DatePicker;
+                           ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:19: error: package javafx.scene.control does not exist
+import javafx.scene.control.RadioButton;
+                           ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:20: error: package javafx.scene.control does not exist
+import javafx.scene.control.Toggle;
+                           ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:21: error: package javafx.scene.control does not exist
+import javafx.scene.control.ToggleGroup;
+                           ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:22: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.StackPane;
+                          ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:23: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.VBox;
+                          ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:24: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:26: error: cannot find symbol
+public class JavaFX_DatePicker extends Application {
+                                       ^
+  symbol: class Application
+src/main/java/com/sorald/JavaFX_DatePicker.java:29: error: cannot find symbol
+public void start(Stage primaryStage) {
+                  ^
+  symbol:   class Stage
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:28: error: method does not override or implement a method from a supertype
+@Override
+^
+src/main/java/com/sorald/JavaFX_DatePicker.java:31: error: cannot find symbol
+    DatePicker datePicker = new DatePicker();
+    ^
+  symbol:   class DatePicker
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:31: error: cannot find symbol
+    DatePicker datePicker = new DatePicker();
+                                ^
+  symbol:   class DatePicker
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:32: error: cannot find symbol
+    datePicker.setOnAction(new EventHandler() {
+                               ^
+  symbol:   class EventHandler
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:34: error: cannot find symbol
+        public void handle(Event event) {
+                           ^
+  symbol: class Event
+src/main/java/com/sorald/JavaFX_DatePicker.java:33: error: method does not override or implement a method from a supertype
+        @Override
+        ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:42: error: cannot find symbol
+    Button btnNow = new Button("Now");
+    ^
+  symbol:   class Button
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:42: error: cannot find symbol
+    Button btnNow = new Button("Now");
+                        ^
+  symbol:   class Button
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:43: error: cannot find symbol
+    btnNow.setOnAction(new EventHandler() {
+                           ^
+  symbol:   class EventHandler
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:46: error: cannot find symbol
+        public void handle(Event event) {
+                           ^
+  symbol: class Event
+src/main/java/com/sorald/JavaFX_DatePicker.java:45: error: method does not override or implement a method from a supertype
+        @Override
+        ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:52: error: cannot find symbol
+    final ToggleGroup groupChronology = new ToggleGroup();
+          ^
+  symbol:   class ToggleGroup
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:52: error: cannot find symbol
+    final ToggleGroup groupChronology = new ToggleGroup();
+                                            ^
+  symbol:   class ToggleGroup
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:53: error: cannot find symbol
+    RadioButton optDefault = new RadioButton("default");
+    ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:53: error: cannot find symbol
+    RadioButton optDefault = new RadioButton("default");
+                                 ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:58: error: cannot find symbol
+    RadioButton optHijrah = new RadioButton("HijrahChronology");
+    ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:58: error: cannot find symbol
+    RadioButton optHijrah = new RadioButton("HijrahChronology");
+                                ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:62: error: cannot find symbol
+    RadioButton optIso = new RadioButton("IsoChronology");
+    ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:62: error: cannot find symbol
+    RadioButton optIso = new RadioButton("IsoChronology");
+                             ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:66: error: cannot find symbol
+    RadioButton optJapanese = new RadioButton("JapaneseChronology");
+    ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:66: error: cannot find symbol
+    RadioButton optJapanese = new RadioButton("JapaneseChronology");
+                                  ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:70: error: cannot find symbol
+    RadioButton optMinguo = new RadioButton("MinguoChronology");
+    ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:70: error: cannot find symbol
+    RadioButton optMinguo = new RadioButton("MinguoChronology");
+                                ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:74: error: cannot find symbol
+    RadioButton optThaiBuddhist = new RadioButton("ThaiBuddhistChronology");
+    ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:74: error: cannot find symbol
+    RadioButton optThaiBuddhist = new RadioButton("ThaiBuddhistChronology");
+                                      ^
+  symbol:   class RadioButton
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:78: error: cannot find symbol
+    groupChronology.selectedToggleProperty().addListener(new ChangeListener<Toggle>(){
+                                                             ^
+  symbol:   class ChangeListener
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:78: error: cannot find symbol
+    groupChronology.selectedToggleProperty().addListener(new ChangeListener<Toggle>(){
+                                                                            ^
+  symbol:   class Toggle
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:81: error: cannot find symbol
+        public void changed(ObservableValue<? extends Toggle> observable, 
+                            ^
+  symbol: class ObservableValue
+src/main/java/com/sorald/JavaFX_DatePicker.java:81: error: cannot find symbol
+        public void changed(ObservableValue<? extends Toggle> observable, 
+                                                      ^
+  symbol: class Toggle
+src/main/java/com/sorald/JavaFX_DatePicker.java:82: error: cannot find symbol
+                Toggle oldValue, Toggle newValue) {
+                ^
+  symbol: class Toggle
+src/main/java/com/sorald/JavaFX_DatePicker.java:82: error: cannot find symbol
+                Toggle oldValue, Toggle newValue) {
+                                 ^
+  symbol: class Toggle
+src/main/java/com/sorald/JavaFX_DatePicker.java:80: error: method does not override or implement a method from a supertype
+        @Override
+        ^
+src/main/java/com/sorald/JavaFX_DatePicker.java:93: error: cannot find symbol
+    VBox vBox = new VBox();
+    ^
+  symbol:   class VBox
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:93: error: cannot find symbol
+    VBox vBox = new VBox();
+                    ^
+  symbol:   class VBox
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:98: error: cannot find symbol
+    StackPane root = new StackPane();
+    ^
+  symbol:   class StackPane
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:98: error: cannot find symbol
+    StackPane root = new StackPane();
+                         ^
+  symbol:   class StackPane
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:101: error: cannot find symbol
+    Scene scene = new Scene(root, 300, 250);
+    ^
+  symbol:   class Scene
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:101: error: cannot find symbol
+    Scene scene = new Scene(root, 300, 250);
+                      ^
+  symbol:   class Scene
+  location: class JavaFX_DatePicker
+src/main/java/com/sorald/JavaFX_DatePicker.java:108: error: cannot find symbol
+    launch(args);
+    ^
+  symbol:   method launch(String[])
+  location: class JavaFX_DatePicker
+55 errors
+src/main/java/com/sorald/C117496.java:3: error: cannot find symbol
+class CricPlayer extends Player{
+                         ^
+  symbol: class Player
+1 error
+src/main/java/com/sorald/VoiceHandler.java:9: error: cannot find symbol
+        (new Thread(new HelloRunnable())).start();
+                        ^
+  symbol:   class HelloRunnable
+  location: class VoiceHandler
+1 error
+src/main/java/com/sorald/StockCheck.java:4: error: cannot find symbol
+    private Stock[] d;
+            ^
+  symbol:   class Stock
+  location: class StockCheck
+src/main/java/com/sorald/StockCheck.java:10: error: cannot find symbol
+    public Stock getStock(String name) {
+           ^
+  symbol:   class Stock
+  location: class StockCheck
+src/main/java/com/sorald/StockCheck.java:6: error: cannot find symbol
+        d = new Stock[2];
+                ^
+  symbol:   class Stock
+  location: class StockCheck
+src/main/java/com/sorald/StockCheck.java:7: error: cannot find symbol
+        d[0] = new Stock("a","test1", 22);
+                   ^
+  symbol:   class Stock
+  location: class StockCheck
+src/main/java/com/sorald/StockCheck.java:8: error: cannot find symbol
+        d[1] = new Stock("b","test2", 34);
+                   ^
+  symbol:   class Stock
+  location: class StockCheck
+5 errors
+src/main/java/com/sorald/Deck.java:12: error: cannot find symbol
+private ArrayList<Card> cardDeck = new ArrayList<>();
+                  ^
+  symbol:   class Card
+  location: class Deck
+src/main/java/com/sorald/Deck.java:25: error: cannot find symbol
+public Card get(int i) { return cardDeck.get(i); }
+       ^
+  symbol:   class Card
+  location: class Deck
+src/main/java/com/sorald/Deck.java:19: error: cannot find symbol
+     cardDeck.add(new Card(number, suit));
+                      ^
+  symbol:   class Card
+  location: class Deck
+3 errors
+src/main/java/com/sorald/mainClass.java:12: error: class MainClass is public, should be declared in a file named MainClass.java
+public class MainClass {
+       ^
+Note: src/main/java/com/sorald/mainClass.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 error
+src/main/java/com/sorald/C160071.java:3: error: cannot find symbol
+    Person boss;
+    ^
+  symbol:   class Person
+  location: class Performance
+src/main/java/com/sorald/C160071.java:4: error: cannot find symbol
+    Person worker;
+    ^
+  symbol:   class Person
+  location: class Performance
+src/main/java/com/sorald/C160071.java:7: error: cannot find symbol
+    public Performance(Person boss, Person worker, int performanceRating){
+                       ^
+  symbol:   class Person
+  location: class Performance
+src/main/java/com/sorald/C160071.java:7: error: cannot find symbol
+    public Performance(Person boss, Person worker, int performanceRating){
+                                    ^
+  symbol:   class Person
+  location: class Performance
+4 errors
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:62: error: cannot find symbol
+    protected void updatePaths(JCheckBoxTree cbt,
+                               ^
+  symbol:   class JCheckBoxTree
+  location: class MyDomainCheckBoxTree
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:63: error: package JCheckBoxTree does not exist
+                               JCheckBoxTree.CheckChangeEvent event){
+                                            ^
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:118: error: cannot find symbol
+        JCheckBoxTree cbt;
+        ^
+  symbol:   class JCheckBoxTree
+  location: class MyDomainCheckBoxTree.LazyCheckBoxCellRenderer
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:129: error: cannot find symbol
+        public void setCheckBoxTree(JCheckBoxTree someCbt) { cbt = someCbt;}
+                                    ^
+  symbol:   class JCheckBoxTree
+  location: class MyDomainCheckBoxTree.LazyCheckBoxCellRenderer
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:25: error: cannot find symbol
+        final JCheckBoxTree cbt;
+              ^
+  symbol:   class JCheckBoxTree
+  location: class MyDomainCheckBoxTree
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:28: error: cannot find symbol
+            cbt = new JCheckBoxTree();
+                      ^
+  symbol:   class JCheckBoxTree
+  location: class MyDomainCheckBoxTree
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:33: error: cannot find symbol
+            cbt = new JCheckBoxTree(treeModel, null, treeCellRenderer);
+                      ^
+  symbol:   class JCheckBoxTree
+  location: class MyDomainCheckBoxTree
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:44: error: package JCheckBoxTree does not exist
+        cbt.addCheckChangeEventListener(new JCheckBoxTree.CheckChangeEventListener() {
+                                                         ^
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:45: error: package JCheckBoxTree does not exist
+            public void checkStateChanged(JCheckBoxTree.CheckChangeEvent event) {
+                                                       ^
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:145: error: package JCheckBoxTree does not exist
+                JCheckBoxTree.CheckedNode cn = null;
+                             ^
+src/main/java/com/sorald/MyDomainCheckBoxTree.java:172: error: cannot find symbol
+            final DefaultMutableTreeNode node = JCheckBoxTree.getTreeNode(event.getPath());
+                                                ^
+  symbol:   variable JCheckBoxTree
+  location: class MyDomainCheckBoxTree.NodeExpansionListener
+Note: src/main/java/com/sorald/MyDomainCheckBoxTree.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+11 errors
+src/main/java/com/sorald/C161676.java:4: error: cannot find symbol
+    DateTime timestamp;
+    ^
+  symbol:   class DateTime
+  location: class KeyDataPoint
+1 error
+src/main/java/com/sorald/JndiInit.java:5: error: package javax.annotation does not exist
+import javax.annotation.PostConstruct;
+                       ^
+src/main/java/com/sorald/JndiInit.java:6: error: package javax.annotation does not exist
+import javax.annotation.PreDestroy;
+                       ^
+src/main/java/com/sorald/JndiInit.java:11: error: cannot find symbol
+    @PostConstruct
+     ^
+  symbol:   class PostConstruct
+  location: class JndiInit
+src/main/java/com/sorald/JndiInit.java:16: error: cannot find symbol
+    @PreDestroy
+     ^
+  symbol:   class PreDestroy
+  location: class JndiInit
+4 errors
+src/main/java/com/sorald/InstrumentsAdapter.java:2: error: package javax.xml.bind does not exist
+import javax.xml.bind.JAXBElement;
+                     ^
+src/main/java/com/sorald/InstrumentsAdapter.java:3: error: package javax.xml.bind.annotation.adapters does not exist
+import javax.xml.bind.annotation.adapters.XmlAdapter;
+                                         ^
+src/main/java/com/sorald/InstrumentsAdapter.java:6: error: cannot find symbol
+public class InstrumentsAdapter extends XmlAdapter<JAXBElement<Instruments>, Instruments> {
+                                        ^
+  symbol: class XmlAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:6: error: cannot find symbol
+public class InstrumentsAdapter extends XmlAdapter<JAXBElement<Instruments>, Instruments> {
+                                                   ^
+  symbol: class JAXBElement
+src/main/java/com/sorald/InstrumentsAdapter.java:6: error: cannot find symbol
+public class InstrumentsAdapter extends XmlAdapter<JAXBElement<Instruments>, Instruments> {
+                                                               ^
+  symbol: class Instruments
+src/main/java/com/sorald/InstrumentsAdapter.java:6: error: cannot find symbol
+public class InstrumentsAdapter extends XmlAdapter<JAXBElement<Instruments>, Instruments> {
+                                                                             ^
+  symbol: class Instruments
+src/main/java/com/sorald/InstrumentsAdapter.java:11: error: cannot find symbol
+    public Instruments unmarshal(JAXBElement<Instruments> v) throws Exception {
+                                 ^
+  symbol:   class JAXBElement
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:11: error: cannot find symbol
+    public Instruments unmarshal(JAXBElement<Instruments> v) throws Exception {
+                                             ^
+  symbol:   class Instruments
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:11: error: cannot find symbol
+    public Instruments unmarshal(JAXBElement<Instruments> v) throws Exception {
+           ^
+  symbol:   class Instruments
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:16: error: cannot find symbol
+    public JAXBElement<Instruments> marshal(Instruments v) throws Exception {
+                                            ^
+  symbol:   class Instruments
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:16: error: cannot find symbol
+    public JAXBElement<Instruments> marshal(Instruments v) throws Exception {
+           ^
+  symbol:   class JAXBElement
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:16: error: cannot find symbol
+    public JAXBElement<Instruments> marshal(Instruments v) throws Exception {
+                       ^
+  symbol:   class Instruments
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:10: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/InstrumentsAdapter.java:15: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/InstrumentsAdapter.java:17: error: cannot find symbol
+        return new JAXBElement<Instruments>(new QName("instruments" + counter++), Instruments.class, v);
+                   ^
+  symbol:   class JAXBElement
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:17: error: cannot find symbol
+        return new JAXBElement<Instruments>(new QName("instruments" + counter++), Instruments.class, v);
+                               ^
+  symbol:   class Instruments
+  location: class InstrumentsAdapter
+src/main/java/com/sorald/InstrumentsAdapter.java:17: error: cannot find symbol
+        return new JAXBElement<Instruments>(new QName("instruments" + counter++), Instruments.class, v);
+                                                                                  ^
+  symbol:   class Instruments
+  location: class InstrumentsAdapter
+17 errors
+src/main/java/com/sorald/GuiTest.java:11: error: class GUITest is public, should be declared in a file named GUITest.java
+public class GUITest {
+       ^
+1 error
+src/main/java/com/sorald/C295009.java:2: error: cannot find symbol
+class BinarySearchTree<T extends Comparable<T>> extends AbstractBinaryTree<T>
+                                                        ^
+  symbol: class AbstractBinaryTree
+1 error
+src/main/java/com/sorald/MobilePhone.java:17: error: cannot find symbol
+ public ArrayList < Contact > contacts;
+                    ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:24: error: cannot find symbol
+ public Boolean addContact(Contact contact) {
+                           ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:35: error: cannot find symbol
+ public ArrayList < Contact > getContacts() {
+                    ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:39: error: cannot find symbol
+ public void updateContact(Contact oldContact, Contact newContact) {
+                           ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:39: error: cannot find symbol
+ public void updateContact(Contact oldContact, Contact newContact) {
+                                               ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:47: error: cannot find symbol
+ public void removeContact(Contact contact) {
+                           ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:55: error: cannot find symbol
+ public int searchContact(Contact contact) {
+                          ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:67: error: cannot find symbol
+ private int findPosition(Contact contact) {
+                          ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:21: error: cannot find symbol
+  this.contacts = new ArrayList < Contact > ();
+                                  ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:74: error: cannot find symbol
+   Contact contact = this.contacts.get(i);
+   ^
+  symbol:   class Contact
+  location: class MobilePhone1
+src/main/java/com/sorald/MobilePhone.java:110: error: cannot find symbol
+      Contact newcontact = Contact.createContact(phoneNumber, name);
+      ^
+  symbol:   class Contact
+  location: class MobilePhone
+src/main/java/com/sorald/MobilePhone.java:110: error: cannot find symbol
+      Contact newcontact = Contact.createContact(phoneNumber, name);
+                           ^
+  symbol:   variable Contact
+  location: class MobilePhone
+src/main/java/com/sorald/MobilePhone.java:143: error: cannot find symbol
+       phone.updateContact(phone.getContacts().get(j), Contact.createContact(newNumber, newName));
+                                                       ^
+  symbol:   variable Contact
+  location: class MobilePhone
+13 errors
+src/main/java/com/sorald/CarV7Tester.java:24: error: cannot find symbol
+        CarV7 car1 = new CarV7(carType1, sMiles1, eMiles1, gals1, pricePerGallon1);
+        ^
+  symbol:   class CarV7
+  location: class CarV7Tester
+src/main/java/com/sorald/CarV7Tester.java:24: error: cannot find symbol
+        CarV7 car1 = new CarV7(carType1, sMiles1, eMiles1, gals1, pricePerGallon1);
+                         ^
+  symbol:   class CarV7
+  location: class CarV7Tester
+src/main/java/com/sorald/CarV7Tester.java:25: error: cannot find symbol
+        CarV7 car2 = new CarV7(carType2, sMiles2, eMiles2, gals2, pricePerGallon2);
+        ^
+  symbol:   class CarV7
+  location: class CarV7Tester
+src/main/java/com/sorald/CarV7Tester.java:25: error: cannot find symbol
+        CarV7 car2 = new CarV7(carType2, sMiles2, eMiles2, gals2, pricePerGallon2);
+                         ^
+  symbol:   class CarV7
+  location: class CarV7Tester
+src/main/java/com/sorald/CarV7Tester.java:26: error: cannot find symbol
+        CarV7 car3 = new CarV7(carType3, sMiles3, eMiles3, gals3, pricePerGallon3);
+        ^
+  symbol:   class CarV7
+  location: class CarV7Tester
+src/main/java/com/sorald/CarV7Tester.java:26: error: cannot find symbol
+        CarV7 car3 = new CarV7(carType3, sMiles3, eMiles3, gals3, pricePerGallon3);
+                         ^
+  symbol:   class CarV7
+  location: class CarV7Tester
+6 errors
+src/main/java/com/sorald/TestController.java:6: error: package javafx.event does not exist
+import javafx.event.EventHandler;
+                   ^
+src/main/java/com/sorald/TestController.java:7: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/TestController.java:8: error: package javafx.fxml does not exist
+import javafx.fxml.Initializable;
+                  ^
+src/main/java/com/sorald/TestController.java:9: error: package javafx.scene.input does not exist
+import javafx.scene.input.MouseEvent;
+                         ^
+src/main/java/com/sorald/TestController.java:10: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.Pane;
+                          ^
+src/main/java/com/sorald/TestController.java:12: error: cannot find symbol
+    public class TestController implements Initializable{
+                                           ^
+  symbol: class Initializable
+src/main/java/com/sorald/TestController.java:13: error: cannot find symbol
+        @FXML Pane mainPane;
+              ^
+  symbol:   class Pane
+  location: class TestController
+src/main/java/com/sorald/TestController.java:14: error: cannot find symbol
+        @FXML Pane overlayPane;
+              ^
+  symbol:   class Pane
+  location: class TestController
+src/main/java/com/sorald/TestController.java:13: error: cannot find symbol
+        @FXML Pane mainPane;
+         ^
+  symbol:   class FXML
+  location: class TestController
+src/main/java/com/sorald/TestController.java:14: error: cannot find symbol
+        @FXML Pane overlayPane;
+         ^
+  symbol:   class FXML
+  location: class TestController
+src/main/java/com/sorald/TestController.java:15: error: method does not override or implement a method from a supertype
+        @Override
+        ^
+src/main/java/com/sorald/TestController.java:19: error: cannot find symbol
+            overlayPane.addEventHandler(MouseEvent.MOUSE_PRESSED,
+                                        ^
+  symbol:   variable MouseEvent
+  location: class TestController
+src/main/java/com/sorald/TestController.java:20: error: cannot find symbol
+                    new EventHandler<MouseEvent>(){
+                        ^
+  symbol:   class EventHandler
+  location: class TestController
+src/main/java/com/sorald/TestController.java:20: error: cannot find symbol
+                    new EventHandler<MouseEvent>(){
+                                     ^
+  symbol:   class MouseEvent
+  location: class TestController
+src/main/java/com/sorald/TestController.java:22: error: cannot find symbol
+                        public void handle(MouseEvent arg0) {
+                                           ^
+  symbol: class MouseEvent
+src/main/java/com/sorald/TestController.java:21: error: method does not override or implement a method from a supertype
+                        @Override
+                        ^
+16 errors
+src/main/java/com/sorald/StudentDriver.java:9: error: cannot find symbol
+    private static Student student1, student2, student3;
+                   ^
+  symbol:   class Student
+  location: class StudentDriver
+src/main/java/com/sorald/StudentDriver.java:12: error: cannot find symbol
+        Map<Student, Integer> studentMap = new HashMap<Student, Integer>();
+            ^
+  symbol:   class Student
+  location: class StudentDriver
+src/main/java/com/sorald/StudentDriver.java:12: error: cannot find symbol
+        Map<Student, Integer> studentMap = new HashMap<Student, Integer>();
+                                                       ^
+  symbol:   class Student
+  location: class StudentDriver
+src/main/java/com/sorald/StudentDriver.java:14: error: cannot find symbol
+        student1 = new Student();
+                       ^
+  symbol:   class Student
+  location: class StudentDriver
+src/main/java/com/sorald/StudentDriver.java:15: error: cannot find symbol
+        student2 = new Student();
+                       ^
+  symbol:   class Student
+  location: class StudentDriver
+src/main/java/com/sorald/StudentDriver.java:23: error: cannot find symbol
+        for (Entry<Student, Integer> entry : studentMap.entrySet()) {
+                   ^
+  symbol:   class Student
+  location: class StudentDriver
+src/main/java/com/sorald/StudentDriver.java:31: error: cannot find symbol
+        student3 = new Student();
+                       ^
+  symbol:   class Student
+  location: class StudentDriver
+7 errors
+src/main/java/com/sorald/Entries.java:12: error: cannot find symbol
+    private Phone phone;
+            ^
+  symbol:   class Phone
+  location: class Entries
+src/main/java/com/sorald/Entries.java:44: error: cannot find symbol
+    public Phone getPhone(){
+           ^
+  symbol:   class Phone
+  location: class Entries
+src/main/java/com/sorald/Entries.java:47: error: cannot find symbol
+    public void setPhone(Phone phone){
+                         ^
+  symbol:   class Phone
+  location: class Entries
+3 errors
+src/main/java/com/sorald/Songs.java:5: error: cannot find symbol
+    private List<Levels> levels;
+                 ^
+  symbol:   class Levels
+  location: class Songs
+src/main/java/com/sorald/Songs.java:7: error: cannot find symbol
+    public List<Levels> getLevels() {
+                ^
+  symbol:   class Levels
+  location: class Songs
+src/main/java/com/sorald/Songs.java:11: error: cannot find symbol
+    public void setLevels(List<Levels> levels) {
+                               ^
+  symbol:   class Levels
+  location: class Songs
+3 errors
+src/main/java/com/sorald/Template.java:2: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/Template.java:3: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/Template.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAttribute;
+                                ^
+src/main/java/com/sorald/Template.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/Template.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlType;
+                                ^
+src/main/java/com/sorald/Template.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlValue;
+                                ^
+src/main/java/com/sorald/Template.java:9: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/Template.java:10: error: cannot find symbol
+@XmlType(name = "", propOrder = { "content" })
+ ^
+  symbol: class XmlType
+src/main/java/com/sorald/Template.java:11: error: cannot find symbol
+@XmlRootElement(name = "template")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/Template.java:9: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/Template.java:14: error: cannot find symbol
+    @XmlValue
+     ^
+  symbol:   class XmlValue
+  location: class Template
+src/main/java/com/sorald/Template.java:16: error: cannot find symbol
+    @XmlAttribute(name = "default")
+     ^
+  symbol:   class XmlAttribute
+  location: class Template
+src/main/java/com/sorald/Template.java:18: error: cannot find symbol
+    @XmlAttribute
+     ^
+  symbol:   class XmlAttribute
+  location: class Template
+13 errors
+src/main/java/com/sorald/MovingRectangle.java:25: error: cannot find symbol
+    private Rectangle[] rectangles = new Rectangle[10];
+            ^
+  symbol:   class Rectangle
+  location: class MovingRectangle
+src/main/java/com/sorald/MovingRectangle.java:25: error: cannot find symbol
+    private Rectangle[] rectangles = new Rectangle[10];
+                                         ^
+  symbol:   class Rectangle
+  location: class MovingRectangle
+src/main/java/com/sorald/MovingRectangle.java:138: error: cannot find symbol
+            rectangles[count] = new Rectangle(widthParam, heightParam, xBegin, yBegin, color);
+                                    ^
+  symbol:   class Rectangle
+  location: class MovingRectangle
+3 errors
+src/main/java/com/sorald/LayerType.java:4: error: cannot find symbol
+      private Point2D[] points;
+              ^
+  symbol:   class Point2D
+  location: class LayerType
+1 error
+src/main/java/com/sorald/C233508.java:2: error: cannot find symbol
+class DayTrafficReport extends TrafficReport{}
+                               ^
+  symbol: class TrafficReport
+1 error
+src/main/java/com/sorald/ErrorController.java:4: error: package javafx.fxml does not exist
+import javafx.fxml.FXML;
+                  ^
+src/main/java/com/sorald/ErrorController.java:5: error: package javafx.scene.control does not exist
+import javafx.scene.control.Label;
+                           ^
+src/main/java/com/sorald/ErrorController.java:9: error: cannot find symbol
+    private Label errorMessage ;
+            ^
+  symbol:   class Label
+  location: class ErrorController
+src/main/java/com/sorald/ErrorController.java:8: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class ErrorController
+src/main/java/com/sorald/ErrorController.java:15: error: cannot find symbol
+    @FXML
+     ^
+  symbol:   class FXML
+  location: class ErrorController
+5 errors
+src/main/java/com/sorald/SalariedWorker.java:4: error: cannot find symbol
+public class SalariedWorker extends Employee {
+                                    ^
+  symbol: class Employee
+1 error
+src/main/java/com/sorald/ReadableWritableObservableValue.java:5: error: package javafx.beans does not exist
+import javafx.beans.InvalidationListener;
+                   ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:6: error: package javafx.beans.value does not exist
+import javafx.beans.value.ChangeListener;
+                         ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:7: error: package javafx.beans.value does not exist
+import javafx.beans.value.ObservableValue;
+                         ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:8: error: package javafx.beans.value does not exist
+import javafx.beans.value.WritableValue;
+                         ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:10: error: cannot find symbol
+public class ReadableWritableObservableValue<T> implements ObservableValue<T>, WritableValue<T>
+                                                           ^
+  symbol: class ObservableValue
+src/main/java/com/sorald/ReadableWritableObservableValue.java:10: error: cannot find symbol
+public class ReadableWritableObservableValue<T> implements ObservableValue<T>, WritableValue<T>
+                                                                               ^
+  symbol: class WritableValue
+src/main/java/com/sorald/ReadableWritableObservableValue.java:22: error: cannot find symbol
+    public void addListener(InvalidationListener listener)
+                            ^
+  symbol:   class InvalidationListener
+  location: class ReadableWritableObservableValue<T>
+  where T is a type-variable:
+    T extends Object declared in class ReadableWritableObservableValue
+src/main/java/com/sorald/ReadableWritableObservableValue.java:28: error: cannot find symbol
+    public void removeListener(InvalidationListener listener)
+                               ^
+  symbol:   class InvalidationListener
+  location: class ReadableWritableObservableValue<T>
+  where T is a type-variable:
+    T extends Object declared in class ReadableWritableObservableValue
+src/main/java/com/sorald/ReadableWritableObservableValue.java:34: error: cannot find symbol
+    public void addListener(ChangeListener<? super T> listener)
+                            ^
+  symbol:   class ChangeListener
+  location: class ReadableWritableObservableValue<T>
+  where T is a type-variable:
+    T extends Object declared in class ReadableWritableObservableValue
+src/main/java/com/sorald/ReadableWritableObservableValue.java:40: error: cannot find symbol
+    public void removeListener(ChangeListener<? super T> listener)
+                               ^
+  symbol:   class ChangeListener
+  location: class ReadableWritableObservableValue<T>
+  where T is a type-variable:
+    T extends Object declared in class ReadableWritableObservableValue
+src/main/java/com/sorald/ReadableWritableObservableValue.java:21: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:27: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:33: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:39: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:45: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/ReadableWritableObservableValue.java:51: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+16 errors
+src/main/java/com/sorald/HourlyWorker.java:4: error: cannot find symbol
+public class HourlyWorker extends Employee{
+                                  ^
+  symbol: class Employee
+1 error
+src/main/java/com/sorald/TreeNodeInOrderIterator.java:8: error: cannot find symbol
+    private final Stack<TreeNode<T>> stack;
+                        ^
+  symbol:   class TreeNode
+  location: class TreeNodeInOrderIterator<T>
+  where T is a type-variable:
+    T extends Object declared in class TreeNodeInOrderIterator
+src/main/java/com/sorald/TreeNodeInOrderIterator.java:10: error: cannot find symbol
+    public TreeNodeInOrderIterator(TreeNode<T> root) {
+                                   ^
+  symbol:   class TreeNode
+  location: class TreeNodeInOrderIterator<T>
+  where T is a type-variable:
+    T extends Object declared in class TreeNodeInOrderIterator
+src/main/java/com/sorald/TreeNodeInOrderIterator.java:34: error: cannot find symbol
+    private void pushLeftChildren(TreeNode<T> cur) {
+                                  ^
+  symbol:   class TreeNode
+  location: class TreeNodeInOrderIterator<T>
+  where T is a type-variable:
+    T extends Object declared in class TreeNodeInOrderIterator
+src/main/java/com/sorald/TreeNodeInOrderIterator.java:11: error: cannot find symbol
+        this.stack = new Stack<TreeNode<T>>();
+                               ^
+  symbol:   class TreeNode
+  location: class TreeNodeInOrderIterator<T>
+  where T is a type-variable:
+    T extends Object declared in class TreeNodeInOrderIterator
+src/main/java/com/sorald/TreeNodeInOrderIterator.java:24: error: cannot find symbol
+        TreeNode<T> top = stack.pop();
+        ^
+  symbol:   class TreeNode
+  location: class TreeNodeInOrderIterator<T>
+  where T is a type-variable:
+    T extends Object declared in class TreeNodeInOrderIterator
+5 errors
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:2: error: package javafx.beans.property does not exist
+import javafx.beans.property.SimpleBooleanProperty;
+                            ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:3: error: package javafx.beans.value does not exist
+import javafx.beans.value.ChangeListener;
+                         ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:4: error: package javafx.beans.value does not exist
+import javafx.beans.value.ObservableValue;
+                         ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:5: error: package javafx.scene.control does not exist
+import javafx.scene.control.TreeItem;
+                           ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:6: error: package javafx.scene.control.cell does not exist
+import javafx.scene.control.cell.CheckBoxTreeCell;
+                                ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:9: error: cannot find symbol
+public class CheckBoxTreeCellExt<T> extends CheckBoxTreeCell<T> implements ChangeListener<Boolean>
+                                            ^
+  symbol: class CheckBoxTreeCell
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:9: error: cannot find symbol
+public class CheckBoxTreeCellExt<T> extends CheckBoxTreeCell<T> implements ChangeListener<Boolean>
+                                                                           ^
+  symbol: class ChangeListener
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:11: error: cannot find symbol
+    protected SimpleBooleanProperty linkedDisabledProperty;
+              ^
+  symbol:   class SimpleBooleanProperty
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:45: error: cannot find symbol
+    public void changed(ObservableValue<? extends Boolean> arg0, Boolean oldVal, Boolean newVal)
+                        ^
+  symbol:   class ObservableValue
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:13: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:16: error: cannot find symbol
+        super.updateItem(item, empty);
+        ^
+  symbol:   variable super
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:20: error: cannot find symbol
+            TreeItem<T> treeItem = treeItemProperty().getValue();
+            ^
+  symbol:   class TreeItem
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:20: error: cannot find symbol
+            TreeItem<T> treeItem = treeItemProperty().getValue();
+                                   ^
+  symbol:   method treeItemProperty()
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:23: error: cannot find symbol
+                if(treeItem instanceof CheckBoxTreeItemExt<?>)
+                                       ^
+  symbol:   class CheckBoxTreeItemExt
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:25: error: cannot find symbol
+                    CheckBoxTreeItemExt<T> checkItem = (CheckBoxTreeItemExt<T>)treeItem;
+                    ^
+  symbol:   class CheckBoxTreeItemExt
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:25: error: cannot find symbol
+                    CheckBoxTreeItemExt<T> checkItem = (CheckBoxTreeItemExt<T>)treeItem;
+                                                        ^
+  symbol:   class CheckBoxTreeItemExt
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:44: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/CheckBoxTreeCellExt.java:47: error: cannot find symbol
+        setDisable(newVal);
+        ^
+  symbol:   method setDisable(Boolean)
+  location: class CheckBoxTreeCellExt<T>
+  where T is a type-variable:
+    T extends Object declared in class CheckBoxTreeCellExt
+18 errors
+src/main/java/com/sorald/AwithBCount.java:4: error: cannot find symbol
+    private A a;
+            ^
+  symbol:   class A
+  location: class AwithBCount
+src/main/java/com/sorald/AwithBCount.java:6: error: cannot find symbol
+    public AwithBCount(Long bCount, A a){
+                                    ^
+  symbol:   class A
+  location: class AwithBCount
+2 errors
+src/main/java/com/sorald/C29630.java:5: error: cannot find symbol
+   public final Connection connection;
+                ^
+  symbol:   class Connection
+  location: class WrappedConnection
+src/main/java/com/sorald/C29630.java:7: error: cannot find symbol
+   WrappedConnection(Connection connection, String host, String database) {      
+                     ^
+  symbol:   class Connection
+  location: class WrappedConnection
+2 errors
+src/main/java/com/sorald/CannotReadException.java:5: error: class CannotWriteException is public, should be declared in a file named CannotWriteException.java
+public class CannotWriteException extends Exception {
+       ^
+1 error
+src/main/java/com/sorald/C2.java:3: error: cannot find symbol
+public class C2 extends C1 {}
+                        ^
+  symbol: class C1
+1 error
+src/main/java/com/sorald/UserAgent.java:4: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessType;
+                                ^
+src/main/java/com/sorald/UserAgent.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlAccessorType;
+                                ^
+src/main/java/com/sorald/UserAgent.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/UserAgent.java:7: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlRootElement;
+                                ^
+src/main/java/com/sorald/UserAgent.java:8: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlType;
+                                ^
+src/main/java/com/sorald/UserAgent.java:10: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+ ^
+  symbol: class XmlAccessorType
+src/main/java/com/sorald/UserAgent.java:11: error: cannot find symbol
+@XmlType(name = "", propOrder = { "styleClass", "template", "support" })
+ ^
+  symbol: class XmlType
+src/main/java/com/sorald/UserAgent.java:12: error: cannot find symbol
+@XmlRootElement(name = "user-agent")
+ ^
+  symbol: class XmlRootElement
+src/main/java/com/sorald/UserAgent.java:18: error: cannot find symbol
+    protected List<Template> template;
+                   ^
+  symbol:   class Template
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:20: error: cannot find symbol
+    protected List<Support> support;
+                   ^
+  symbol:   class Support
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:30: error: cannot find symbol
+    public List<Template> getTemplate() {
+                ^
+  symbol:   class Template
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:37: error: cannot find symbol
+    public List<Support> getSupport() {
+                ^
+  symbol:   class Support
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:10: error: cannot find symbol
+@XmlAccessorType(XmlAccessType.FIELD)
+                 ^
+  symbol: variable XmlAccessType
+src/main/java/com/sorald/UserAgent.java:15: error: cannot find symbol
+    @XmlElement(name = "style-class", required = true)
+     ^
+  symbol:   class XmlElement
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:17: error: cannot find symbol
+    @XmlElement(required = true)
+     ^
+  symbol:   class XmlElement
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:19: error: cannot find symbol
+    @XmlElement(required = true)
+     ^
+  symbol:   class XmlElement
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:32: error: cannot find symbol
+            template = new ArrayList<Template>();
+                                     ^
+  symbol:   class Template
+  location: class UserAgent
+src/main/java/com/sorald/UserAgent.java:39: error: cannot find symbol
+            support = new ArrayList<Support>();
+                                    ^
+  symbol:   class Support
+  location: class UserAgent
+18 errors
+src/main/java/com/sorald/TestClone.java:10: error: cannot find symbol
+        MultiCore myMultiCore = new MultiCore();
+        ^
+  symbol:   class MultiCore
+  location: class TestClone
+src/main/java/com/sorald/TestClone.java:10: error: cannot find symbol
+        MultiCore myMultiCore = new MultiCore();
+                                    ^
+  symbol:   class MultiCore
+  location: class TestClone
+src/main/java/com/sorald/TestClone.java:14: error: cannot find symbol
+        MultiCore newMultiCore = myMultiCore.Clone();
+        ^
+  symbol:   class MultiCore
+  location: class TestClone
+3 errors
+src/main/java/com/sorald/C241417.java:2: error: cannot find symbol
+abstract class AbstractIndex extends Index {
+                                     ^
+  symbol: class Index
+1 error
+src/main/java/com/sorald/tmpTest.java:7: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/tmpTest.java:8: error: package javafx.fxml does not exist
+import javafx.fxml.FXMLLoader;
+                  ^
+src/main/java/com/sorald/tmpTest.java:9: error: package javafx.scene does not exist
+import javafx.scene.Group;
+                   ^
+src/main/java/com/sorald/tmpTest.java:10: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/tmpTest.java:11: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/tmpTest.java:13: error: cannot find symbol
+public class tmpTest extends Application {
+                             ^
+  symbol: class Application
+src/main/java/com/sorald/tmpTest.java:21: error: cannot find symbol
+    final Group m_root = new Group();
+          ^
+  symbol:   class Group
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:24: error: cannot find symbol
+    public void start(Stage primaryStage) throws Exception {
+                      ^
+  symbol:   class Stage
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:17: error: cannot find symbol
+        launch(args);
+        ^
+  symbol:   method launch(String[])
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:21: error: cannot find symbol
+    final Group m_root = new Group();
+                             ^
+  symbol:   class Group
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:23: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/tmpTest.java:33: error: cannot find symbol
+        FXMLLoader l = new FXMLLoader();
+        ^
+  symbol:   class FXMLLoader
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:33: error: cannot find symbol
+        FXMLLoader l = new FXMLLoader();
+                           ^
+  symbol:   class FXMLLoader
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:35: error: cannot find symbol
+        Group mG = (Group) l.load(stream);
+        ^
+  symbol:   class Group
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:35: error: cannot find symbol
+        Group mG = (Group) l.load(stream);
+                    ^
+  symbol:   class Group
+  location: class tmpTest
+src/main/java/com/sorald/tmpTest.java:39: error: cannot find symbol
+        primaryStage.setScene(new Scene(m_root));
+                                  ^
+  symbol:   class Scene
+  location: class tmpTest
+16 errors
+src/main/java/com/sorald/TargetWrapper.java:4: error: cannot find symbol
+    private Target target;
+            ^
+  symbol:   class Target
+  location: class TargetWrapper
+src/main/java/com/sorald/TargetWrapper.java:6: error: cannot find symbol
+    public Target getTarget() {
+           ^
+  symbol:   class Target
+  location: class TargetWrapper
+src/main/java/com/sorald/TargetWrapper.java:10: error: cannot find symbol
+    public void setTarget(Target target) {
+                          ^
+  symbol:   class Target
+  location: class TargetWrapper
+3 errors
+src/main/java/com/sorald/FooTest.java:6: error: package Foo does not exist
+        System.out.println(String.valueOf(Foo.Bar.ONE));
+                                             ^
+1 error
+src/main/java/com/sorald/Sorter.java:11: error: cannot find symbol
+    public List<Wrapper<ObjectType, FieldType>> sort(List<ObjectType> list,
+                ^
+  symbol:   class Wrapper
+  location: class Sorter<ObjectType,FieldType>
+  where ObjectType,FieldType are type-variables:
+    ObjectType extends Object declared in class Sorter
+    FieldType extends Comparable<FieldType> declared in class Sorter
+src/main/java/com/sorald/Sorter.java:14: error: cannot find symbol
+        List<Wrapper<ObjectType, FieldType>> _list = new ArrayList<Wrapper<ObjectType, FieldType>>();
+             ^
+  symbol:   class Wrapper
+  location: class Sorter<ObjectType,FieldType>
+  where ObjectType,FieldType are type-variables:
+    ObjectType extends Object declared in class Sorter
+    FieldType extends Comparable<FieldType> declared in class Sorter
+src/main/java/com/sorald/Sorter.java:14: error: cannot find symbol
+        List<Wrapper<ObjectType, FieldType>> _list = new ArrayList<Wrapper<ObjectType, FieldType>>();
+                                                                   ^
+  symbol:   class Wrapper
+  location: class Sorter<ObjectType,FieldType>
+  where ObjectType,FieldType are type-variables:
+    ObjectType extends Object declared in class Sorter
+    FieldType extends Comparable<FieldType> declared in class Sorter
+src/main/java/com/sorald/Sorter.java:16: error: cannot find symbol
+            Wrapper<ObjectType, FieldType> wrapper = new Wrapper<ObjectType, FieldType>(
+            ^
+  symbol:   class Wrapper
+  location: class Sorter<ObjectType,FieldType>
+  where ObjectType,FieldType are type-variables:
+    ObjectType extends Object declared in class Sorter
+    FieldType extends Comparable<FieldType> declared in class Sorter
+src/main/java/com/sorald/Sorter.java:16: error: cannot find symbol
+            Wrapper<ObjectType, FieldType> wrapper = new Wrapper<ObjectType, FieldType>(
+                                                         ^
+  symbol:   class Wrapper
+  location: class Sorter<ObjectType,FieldType>
+  where ObjectType,FieldType are type-variables:
+    ObjectType extends Object declared in class Sorter
+    FieldType extends Comparable<FieldType> declared in class Sorter
+5 errors
+src/main/java/com/sorald/EchoWS.java:4: error: package javax.jws does not exist
+import javax.jws.WebMethod;
+                ^
+src/main/java/com/sorald/EchoWS.java:5: error: package javax.jws does not exist
+import javax.jws.WebService;
+                ^
+src/main/java/com/sorald/EchoWS.java:6: error: package javax.jws.soap does not exist
+import javax.jws.soap.SOAPBinding;
+                     ^
+src/main/java/com/sorald/EchoWS.java:8: error: cannot find symbol
+@WebService
+ ^
+  symbol: class WebService
+src/main/java/com/sorald/EchoWS.java:9: error: cannot find symbol
+@SOAPBinding(style = SOAPBinding.Style.RPC)
+ ^
+  symbol: class SOAPBinding
+src/main/java/com/sorald/EchoWS.java:9: error: package SOAPBinding does not exist
+@SOAPBinding(style = SOAPBinding.Style.RPC)
+                                ^
+src/main/java/com/sorald/EchoWS.java:12: error: cannot find symbol
+    @WebMethod(operationName = "echo")
+     ^
+  symbol:   class WebMethod
+  location: class EchoWS
+7 errors
+src/main/java/com/sorald/ResponsePojo.java:9: error: class Stats is public, should be declared in a file named Stats.java
+public class Stats {    
+       ^
+1 error
+src/main/java/com/sorald/jsonFormat.java:2: error: package javax.xml.bind.annotation does not exist
+    import javax.xml.bind.annotation.XmlRootElement;
+                                    ^
+src/main/java/com/sorald/jsonFormat.java:9: error: cannot find symbol
+    @XmlRootElement
+     ^
+  symbol: class XmlRootElement
+2 errors
+src/main/java/com/sorald/Spot.java:12: error: class Restaurant is public, should be declared in a file named Restaurant.java
+public class Restaurant extends Spot {
+       ^
+1 error
+src/main/java/com/sorald/FxDialogs.java:5: error: package javafx.scene.control does not exist
+import javafx.scene.control.Label;
+                           ^
+src/main/java/com/sorald/FxDialogs.java:6: error: package javafx.scene.control does not exist
+import javafx.scene.control.TextArea;
+                           ^
+src/main/java/com/sorald/FxDialogs.java:7: error: package javafx.scene.input does not exist
+import javafx.scene.input.KeyCode;
+                         ^
+src/main/java/com/sorald/FxDialogs.java:8: error: package javafx.scene.input does not exist
+import javafx.scene.input.KeyEvent;
+                         ^
+src/main/java/com/sorald/FxDialogs.java:9: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.GridPane;
+                          ^
+src/main/java/com/sorald/FxDialogs.java:10: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.Priority;
+                          ^
+src/main/java/com/sorald/FxDialogs.java:11: error: package javafx.stage does not exist
+import javafx.stage.StageStyle;
+                   ^
+src/main/java/com/sorald/FxDialogs.java:4: error: package javafx.scene.control does not exist
+import javafx.scene.control.*;
+^
+src/main/java/com/sorald/FxDialogs.java:23: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:23: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+                          ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:23: error: package Alert does not exist
+        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+                                     ^
+src/main/java/com/sorald/FxDialogs.java:24: error: cannot find symbol
+        alert.initStyle(StageStyle.UTILITY);
+                        ^
+  symbol:   variable StageStyle
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:33: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.WARNING);
+        ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:33: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.WARNING);
+                          ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:33: error: package Alert does not exist
+        Alert alert = new Alert(Alert.AlertType.WARNING);
+                                     ^
+src/main/java/com/sorald/FxDialogs.java:34: error: cannot find symbol
+        alert.initStyle(StageStyle.UTILITY);
+                        ^
+  symbol:   variable StageStyle
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:43: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+        ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:43: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+                          ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:43: error: package Alert does not exist
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+                                     ^
+src/main/java/com/sorald/FxDialogs.java:44: error: cannot find symbol
+        alert.initStyle(StageStyle.UTILITY);
+                        ^
+  symbol:   variable StageStyle
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:53: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+        ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:53: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+                          ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:53: error: package Alert does not exist
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+                                     ^
+src/main/java/com/sorald/FxDialogs.java:54: error: cannot find symbol
+        alert.initStyle(StageStyle.UTILITY);
+                        ^
+  symbol:   variable StageStyle
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:68: error: cannot find symbol
+        textArea.setWrapText(true);
+                ^
+  symbol:   method setWrapText(boolean)
+  location: variable textArea of type TextArea
+src/main/java/com/sorald/FxDialogs.java:70: error: cannot find symbol
+        textArea.setMaxWidth(Double.MAX_VALUE);
+                ^
+  symbol:   method setMaxWidth(double)
+  location: variable textArea of type TextArea
+src/main/java/com/sorald/FxDialogs.java:71: error: cannot find symbol
+        textArea.setMaxHeight(Double.MAX_VALUE);
+                ^
+  symbol:   method setMaxHeight(double)
+  location: variable textArea of type TextArea
+src/main/java/com/sorald/FxDialogs.java:72: error: cannot find symbol
+        GridPane.setVgrow(textArea, Priority.ALWAYS);
+                                    ^
+  symbol:   variable Priority
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:72: error: cannot find symbol
+        GridPane.setVgrow(textArea, Priority.ALWAYS);
+        ^
+  symbol:   variable GridPane
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:73: error: cannot find symbol
+        GridPane.setHgrow(textArea, Priority.ALWAYS);
+                                    ^
+  symbol:   variable Priority
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:73: error: cannot find symbol
+        GridPane.setHgrow(textArea, Priority.ALWAYS);
+        ^
+  symbol:   variable GridPane
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:75: error: cannot find symbol
+        GridPane expContent = new GridPane();
+        ^
+  symbol:   class GridPane
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:75: error: cannot find symbol
+        GridPane expContent = new GridPane();
+                                  ^
+  symbol:   class GridPane
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:91: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:91: error: cannot find symbol
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+                          ^
+  symbol:   class Alert
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:91: error: package Alert does not exist
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+                                     ^
+src/main/java/com/sorald/FxDialogs.java:92: error: cannot find symbol
+        alert.initStyle(StageStyle.UTILITY);
+                        ^
+  symbol:   variable StageStyle
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:98: error: cannot find symbol
+        alert.getDialogPane().addEventFilter(KeyEvent.KEY_PRESSED, event -> {
+                                             ^
+  symbol:   variable KeyEvent
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:99: error: cannot find symbol
+            if (event.getCode().equals(KeyCode.ENTER)) {
+                                       ^
+  symbol:   variable KeyCode
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:115: error: cannot find symbol
+        List<ButtonType> buttons = new ArrayList<>();
+             ^
+  symbol:   class ButtonType
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:117: error: cannot find symbol
+            buttons.add(new ButtonType(option));
+                            ^
+  symbol:   class ButtonType
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:122: error: cannot find symbol
+        Optional<ButtonType> result = alert.showAndWait();
+                 ^
+  symbol:   class ButtonType
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:131: error: cannot find symbol
+        TextInputDialog dialog = new TextInputDialog(defaultValue);
+        ^
+  symbol:   class TextInputDialog
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:131: error: cannot find symbol
+        TextInputDialog dialog = new TextInputDialog(defaultValue);
+                                     ^
+  symbol:   class TextInputDialog
+  location: class FxDialogs
+src/main/java/com/sorald/FxDialogs.java:132: error: cannot find symbol
+        dialog.initStyle(StageStyle.UTILITY);
+                         ^
+  symbol:   variable StageStyle
+  location: class FxDialogs
+45 errors
+src/main/java/com/sorald/NoFocusTest.java:2: error: package javafx.application does not exist
+import javafx.application.Application;
+                         ^
+src/main/java/com/sorald/NoFocusTest.java:3: error: package javafx.scene does not exist
+import javafx.scene.Scene;
+                   ^
+src/main/java/com/sorald/NoFocusTest.java:4: error: package javafx.scene.control does not exist
+import javafx.scene.control.TextField;
+                           ^
+src/main/java/com/sorald/NoFocusTest.java:5: error: package javafx.scene.layout does not exist
+import javafx.scene.layout.VBox;
+                          ^
+src/main/java/com/sorald/NoFocusTest.java:6: error: package javafx.stage does not exist
+import javafx.stage.Stage;
+                   ^
+src/main/java/com/sorald/NoFocusTest.java:8: error: cannot find symbol
+public class NoFocusTest extends Application {
+                                 ^
+  symbol: class Application
+src/main/java/com/sorald/NoFocusTest.java:11: error: cannot find symbol
+    public void start(Stage primaryStage) {
+                      ^
+  symbol:   class Stage
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:10: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+src/main/java/com/sorald/NoFocusTest.java:12: error: cannot find symbol
+        TextField tf1 = new TextField();
+        ^
+  symbol:   class TextField
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:12: error: cannot find symbol
+        TextField tf1 = new TextField();
+                            ^
+  symbol:   class TextField
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:14: error: cannot find symbol
+        TextField tf2 = new TextField();
+        ^
+  symbol:   class TextField
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:14: error: cannot find symbol
+        TextField tf2 = new TextField();
+                            ^
+  symbol:   class TextField
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:16: error: cannot find symbol
+        VBox root = new VBox(5, tf1, tf2);
+        ^
+  symbol:   class VBox
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:16: error: cannot find symbol
+        VBox root = new VBox(5, tf1, tf2);
+                        ^
+  symbol:   class VBox
+  location: class NoFocusTest
+src/main/java/com/sorald/NoFocusTest.java:17: error: cannot find symbol
+        primaryStage.setScene(new Scene(root, 250, 150));
+                                  ^
+  symbol:   class Scene
+  location: class NoFocusTest
+15 errors
+src/main/java/com/sorald/MyMaster.java:20: error: class MySlave1 is public, should be declared in a file named MySlave1.java
+public class MySlave1 extends Thread {
+       ^
+src/main/java/com/sorald/MyMaster.java:40: error: class MySlave2 is public, should be declared in a file named MySlave2.java
+public class MySlave2 extends Thread {
+       ^
+2 errors
+src/main/java/com/sorald/AdapterDATA.java:4: error: package javax.xml.bind.annotation.adapters does not exist
+import javax.xml.bind.annotation.adapters.XmlAdapter;
+                                         ^
+src/main/java/com/sorald/AdapterDATA.java:6: error: cannot find symbol
+public class AdapterDATA extends XmlAdapter<String, String> {
+                                 ^
+  symbol: class XmlAdapter
+src/main/java/com/sorald/AdapterDATA.java:8: error: method does not override or implement a method from a supertype
+@Override
+^
+src/main/java/com/sorald/AdapterDATA.java:12: error: method does not override or implement a method from a supertype
+@Override
+^
+4 errors
+src/main/java/com/sorald/Stadium.java:97: error: cannot find symbol
+ private Seat[][] seats; 
+         ^
+  symbol:   class Seat
+  location: class Stadium
+src/main/java/com/sorald/Stadium.java:117: error: cannot find symbol
+ public Seat[][] getSeats() { return seats; } 
+        ^
+  symbol:   class Seat
+  location: class Stadium
+src/main/java/com/sorald/Stadium.java:118: error: cannot find symbol
+ public Seat getSeat(int row, int col) { return seats[row][col]; }
+        ^
+  symbol:   class Seat
+  location: class Stadium
+src/main/java/com/sorald/Stadium.java:100: error: cannot find symbol
+     seats = new Seat[ROWS][COLUMNS]; 
+                 ^
+  symbol:   class Seat
+  location: class Stadium
+src/main/java/com/sorald/Stadium.java:112: error: cannot find symbol
+                seats[r][c] = new Seat(section, row, number); 
+                                  ^
+  symbol:   class Seat
+  location: class Stadium
+5 errors
+src/main/java/com/sorald/MultiCore.java:4: error: cannot find symbol
+public class MultiCore extends Computer implements Cloneable {
+                               ^
+  symbol: class Computer
+src/main/java/com/sorald/MultiCore.java:7: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+2 errors
+src/main/java/com/sorald/HistoricalData.java:5: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElement;
+                                ^
+src/main/java/com/sorald/HistoricalData.java:6: error: package javax.xml.bind.annotation does not exist
+import javax.xml.bind.annotation.XmlElementWrapper;
+                                ^
+src/main/java/com/sorald/HistoricalData.java:15: error: cannot find symbol
+    private List<Data> data;
+                 ^
+  symbol:   class Data
+  location: class HistoricalData
+src/main/java/com/sorald/HistoricalData.java:19: error: cannot find symbol
+    public List<Data> getData() {
+                ^
+  symbol:   class Data
+  location: class HistoricalData
+src/main/java/com/sorald/HistoricalData.java:23: error: cannot find symbol
+    public void setData(List<Data> data) {
+                             ^
+  symbol:   class Data
+  location: class HistoricalData
+src/main/java/com/sorald/HistoricalData.java:17: error: cannot find symbol
+    @XmlElementWrapper(name="HistoricalData")
+     ^
+  symbol:   class XmlElementWrapper
+  location: class HistoricalData
+src/main/java/com/sorald/HistoricalData.java:18: error: cannot find symbol
+    @XmlElement(name = "Data")
+     ^
+  symbol:   class XmlElement
+  location: class HistoricalData
+7 errors
+src/main/java/com/sorald/ECGenParameterSpec.java:22: error: cannot find symbol
+public class ECGenParameterSpec implements AlgorithmParameterSpec {
+                                           ^
+  symbol: class AlgorithmParameterSpec
+1 error

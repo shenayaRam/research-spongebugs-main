@@ -1,0 +1,23 @@
+package com.sorald;
+public class C395916{
+public int[] post4(int[] nums) {
+  int count = 0;
+
+  for(int i = nums.length - 1 ; i >= 0; i -- ) {
+     if(nums[i] == 4 ) {
+        count = i;
+        break;
+     }
+  }
+
+  int[] result = new int[nums.length - (count + 1)];
+
+   for (int i = count + 1, j = 0; i < nums.length; i++, j++) {
+       result [j] = nums[i];
+   }
+
+
+  return result;
+}
+
+}

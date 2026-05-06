@@ -1,0 +1,5 @@
+package com.sorald;
+public class C165233{
+String processed="Hello????Good? ? ....???".replace("????","*");
+
+}

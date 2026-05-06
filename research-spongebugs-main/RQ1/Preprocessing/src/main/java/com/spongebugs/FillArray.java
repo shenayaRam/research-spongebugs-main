@@ -1,0 +1,25 @@
+package com.sorald;
+public class FillArray{
+    public static void main (String[] args){
+
+
+    int[][] array = {
+            {1,2,3},
+            {4,5,6},
+            {7,8,9}}; //This is your original array
+
+    int temp = 0; //declare a temp variable that will hold a swapped value
+
+    for (int i = 0; i < array[0].length; i++){
+        for (int j = 0; j < array[i].length; j++){
+            if (i < array.length - 1 && j == array[i].length - 1){ //Make sure swapping only
+                temp = array[i][j];                                //occurs within the boundary  
+                array[i][j] = array[i+1][0];                       //of the array. In this case
+                array[i+1][0] = temp;                              //we will only swap if we are
+            }                                                      //at the last element in each
+        }                                                          //row (j==array[i].length-1)
+    }                                                              //3 elements, but index starts
+                                                                   //at 0, so last index is 2 
+  }                                                                   
+  }
+

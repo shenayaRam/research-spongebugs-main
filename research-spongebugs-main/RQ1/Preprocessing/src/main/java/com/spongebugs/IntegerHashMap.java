@@ -1,0 +1,13 @@
+package com.sorald;
+import java.util.HashMap;
+
+public class IntegerHashMap extends HashMap<Integer,Integer>{
+
+    public void addValueToKey(Integer key, Integer valueToAdd){
+        Integer originalValue = this.get(key);
+        Integer newValue = originalValue + valueToAdd;
+        this.put(key, newValue);
+    }
+
+}
+

@@ -1,0 +1,24 @@
+ Reasosns why each is failing to be fixed by spongebugs 
+ 
+ C32672.java :
+     - 0_12 is not a valid Java numeric literal.
+     - Underscores are allowed in numbers, but 0_12 is invalid (it looks like an octal literal but with a misplaced _).
+     - SpongeBugs relies on the Java parser, so any syntax error prevents it from analyzing the file.
+     
+	 Reasons for failure:
+	 Syntax error / invalid numeric literal.
+	 
+C203623.java : 
+     - The variable name is non-ASCII (ZÃ¤hler), likely intended to be Zähler.
+     - SpongeBugs’ Rascal parser does not handle non-ASCII characters in identifiers.
+     - If the file encoding is not UTF-8, the garbled characters cause parsing to fail.
+
+     Reasons for failure: 
+	 Non-ASCII identifier and possible encoding issue.
+	 
+ C172694.java: 
+     - The regex uses lookbehind/lookahead (?<!, ?!) and many escapes.
+     - SpongeBugs’ Rascal parser sometimes fails on complex string literals, especially with many escape sequences.
+
+      Reasosns for Failure : 
+	  Complex regex with escape sequences and lookarounds.

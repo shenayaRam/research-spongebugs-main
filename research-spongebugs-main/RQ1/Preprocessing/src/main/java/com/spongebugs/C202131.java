@@ -1,0 +1,9 @@
+package com.sorald;
+public class C202131{
+private static String sk5;
+
+public static String getSk5(){
+   return sk5;
+}
+
+}

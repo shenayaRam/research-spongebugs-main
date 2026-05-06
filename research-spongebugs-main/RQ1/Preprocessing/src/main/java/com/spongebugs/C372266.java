@@ -1,0 +1,11 @@
+package com.sorald;
+public class C372266{
+public interface Foo<T> {
+    public interface Bar<U> {
+        public void bar(U t);
+    }
+
+    public void addListener(Bar<T> listener);
+}
+
+}

@@ -1,0 +1,7 @@
+package com.sorald;
+public class C218567{
+        double value = 3.20;
+    int whole = (int) value;
+    int fract = (int) ((value - whole) * 100);
+
+}

@@ -1,0 +1,8 @@
+package com.sorald;
+public class C89636{
+public static double  calcExtraCost(double bseCost, double rate)
+{
+  return (bseCost * rate);
+}
+
+}

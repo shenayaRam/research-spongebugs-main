@@ -1,0 +1,6 @@
+package com.sorald;
+public class C191410{
+private final static String DATE_TIME_FORMAT_FILE = "dd_MM_yyyy_HH_mm";
+private final static String DATE_TIME_FORMAT_DATA = "dd/MM/yyyy HH:mm";
+
+}
