@@ -1,0 +1,1 @@
+<issue description> Fix the following Java code by removing the "Integer" constructor (CODE_SMELL, major) and the use of `new Integer(1)` in `layeredPane.add(bg, new Integer(1))` and so on. Also, ensure that non-static fields like `image` are made transient or serializable to avoid memory leaks.</issue>

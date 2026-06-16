@@ -1,0 +1,40 @@
+package com.sorald;
+
+import java.util.Vector;
+public class Splitter {
+/**
+ * @param args
+ */
+public static void main(String[] args) {
+    int[] array = {10, 1,2,3,10,4,5,10,6,7,10,8,10};
+    Vector <int[]> result;
+
+    result = split(array, 10);
+    for (int i = 0; i < result.size(); i++) {
+        int[] split = result.get(i);
+        System.out.println("Array " + i);
+        for (int j=0; j<split.length; j++) {
+            System.out.println(split[j]);
+        }
+    }
+}
+
+private static Vector<int[]> split(int[] array, int value) {
+    Vector<int[]> result = new Vector<int[]>();
+    int loc = 0;
+    int start = 0;
+    boolean isInside = false;
+    
+    while (loc < array.length) {
+        if (array[loc] == value) {
+            if (isInside) { // make array from start to here
+                result.add(new int[start, loc - start]);
+                isInside = false;
+            } 
+            start = loc;
+            isInside = true;
+        }
+        loc++;
+    }
+    return result;
+}

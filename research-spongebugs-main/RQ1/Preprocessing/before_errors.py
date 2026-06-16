@@ -1,6 +1,9 @@
-import pandas as pd
 
+# This script takes a SonarQube issues CSV, counts how often 
+# specific rules appear, and creates a clean summary report of violations per rule.
+import pandas as pd
 rules = [
+
     "S4973", "S2111", "S1192", "S1643",
     "S2130", "S1132", "S2129", "S2864", "S1155", "S1596"
 ]

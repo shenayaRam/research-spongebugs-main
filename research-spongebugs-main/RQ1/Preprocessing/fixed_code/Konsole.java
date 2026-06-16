@@ -1,0 +1,25 @@
+package com.sorald;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+
+/**
+ *
+ * @author adrian
+ */
+public class Konsole {
+    private static Process process;
+    private static BufferedReader reader;
+
+    public static String executeCommand(String command) throws IOException, InterruptedException {
+        String rez = "";
+        process = Runtime.getRuntime().exec(command);
+        process.waitFor();
+        reader = new BufferedReader(new InputStreamReader(process.getInputStream()));
+        while ((line = reader.readLine()) != null) {
+            rez += line + "#";
+        }
+        return rez;
+    }
+}

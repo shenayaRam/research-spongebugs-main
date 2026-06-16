@@ -3,10 +3,10 @@
 # -------------------------------
 # Configuration
 # -------------------------------
-TOKEN="squ_e2eaf3bb32efc9c7fd900d7af433965a3071fca7"
-PROJECT_KEY="before_spongebugs"
+TOKEN="squ_4a6f71854a36a6bdb61a6b50d9a11de99124ab1b"
+PROJECT_KEY="new-java-project-for-7829"
 HOST="http://localhost:9000"
-OUTPUT="before_spongebugs.json"
+OUTPUT="before_LLM.json"
 PAGE_SIZE=500
 
 # --------------------------------

@@ -1,0 +1,1 @@
+Define a constant instead of duplicating this literal "bytePrimitiveField" 3 times. (CODE_SMELL, critical)

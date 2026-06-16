@@ -1,0 +1,40 @@
+package com.sorald;
+import java.util.Arrays;
+
+public class C102492 {
+
+    public static void merge(Integer[] a, Integer[] tempo, 
+                               int leftpos, int rightpos, int rightend)
+    {
+        int leftend = rightpos - 1;
+        int tempos = leftpos;
+        int nbelement = rightend - leftpos + 1;
+
+        while(leftpos <= leftend && rightpos <= rightend)
+        {
+            if(a[leftpos].compareTo(a[rightpos]) <= 0)
+            {
+                tempo[tempos++] = a[leftpos++];
+            }
+            else
+            {
+                tempo[tempos++] = a[rightpos++];
+            }
+        }
+
+        while(leftpos <= leftend)
+        {
+            tempo[tempos++] = a[leftpos++];
+        }
+
+        while(rightpos <= rightend)
+        {
+            tempo[tempos++] = a[rightpos++];
+        }
+
+        for(int i = 0; i < nbelement; i++, rightend--)
+        {
+            a[rightend] = tempo[rightend];
+        }
+    }
+}

@@ -1,8 +1,8 @@
 import json
 from collections import defaultdict
 
-INPUT_FILE = "before_rq2.json"          # your raw SonarQube export
-OUTPUT_FILE = "issues_clean.json"   # output for LLM
+INPUT_FILE = "before_rq2.json"
+OUTPUT_FILE = "issues_clean2.json"
 
 def simplify_issue(issue):
     """
@@ -10,9 +10,9 @@ def simplify_issue(issue):
     """
     return {
         "line": issue.get("line"),
-        "severity": issue.get("severity", "").lower(),
         "type": issue.get("type"),
-        "message": issue.get("message")
+        "message": issue.get("message"),
+        "rule": issue.get("rule"),
     }
 
 def load_json(path):
@@ -42,7 +42,6 @@ def group_by_file(issues):
 def main():
     raw_data = load_json(INPUT_FILE)
 
-    # if your JSON is a single object or list
     if isinstance(raw_data, dict):
         raw_data = [raw_data]
 
@@ -53,7 +52,7 @@ def main():
     for file_path, issues in cleaned.items():
         output.append({
             "file": file_path,
-            "issues": issues[:5]  # 🔥 limit to top 5 issues (important for LLM)
+            "issues": issues   
         })
 
     save_json(output, OUTPUT_FILE)

@@ -26,7 +26,7 @@ From the 7828 compilable Java files, we selected the files which are violating a
 **Files**<br>
 - sonarqube_analysis.json - SonarQube analysis results (11 Spongebugs  Fixable Quality Profile)
 - select_n_files.py - According to the SonarQube results, we need to extract the list of file names that violate any of the 30 fixable rules. This Python script is designed for that purpose.
-- n_files_paths.txt - TThis is the output after running select_n_files.py. It contains the names of the Java code snippets that violate any of the rules fixable by Sorald.
+- n_files_paths.txt - This is the output after running select_n_files.py. It contains the names of the Java code snippets that violate any of the rules fixable by Sorald.
 - move_n_files.py - This script is used to move the relevant Java files into a separate folder named n_files.
 - n_files - This folder is created by running move_n_files.py. It contains 2,393 Java snippets that were identified as violating at least one of the rules fixable by Sorald.
 
