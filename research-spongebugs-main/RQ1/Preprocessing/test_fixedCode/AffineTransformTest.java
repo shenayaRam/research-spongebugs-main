@@ -59,7 +59,7 @@ public class AffineTransformTest extends JPanel implements KeyListener {
         g2d.fillRect(0, 0, width, height);
 
         g2d.setColor(Color.WHITE);
-        g2d.drawString(rotation + " degrees", 10, 20);
+        g2d.drawString(rotation + " radians", 10, 20);
 
 
         //Store old transform so we can apply it
@@ -98,3 +98,24 @@ public class AffineTransformTest extends JPanel implements KeyListener {
         //Chain the transforms (Note order matters)
         transform.setToIdentity();
         transform.concatenate(translateTransform);
+        transform.concatenate(rotationTransform);
+    }
+
+    @Override
+    public void keyReleased(KeyEvent k) {}
+    
+    @Override
+    public void keyTyped(KeyEvent k) {}
+
+
+    public static void main(String input[]){
+        JFrame f= new JFrame("AffineTransform");
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setSize(100, 100);
+        f.setResizable(true);
+        f.getContentPane().setLayout(new BorderLayout());
+        f.getContentPane().add(new AffineTransformTest());
+        f.setVisible(true);
+
+    }
+}

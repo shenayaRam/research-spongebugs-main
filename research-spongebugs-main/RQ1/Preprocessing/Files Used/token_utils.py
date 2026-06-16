@@ -1,3 +1,6 @@
+# This script counts the number of tokens in each Java file in the specified folder 
+# and saves the results to a CSV file.
+
 import os
 import csv
 import tiktoken

@@ -1,3 +1,5 @@
+# This script reads a JSON file containing issues, extracts relevant information, 
+# and writes it to a CSV file.
 from collections import defaultdict
 import csv
 import json

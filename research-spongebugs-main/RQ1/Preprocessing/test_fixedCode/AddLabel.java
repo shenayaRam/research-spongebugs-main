@@ -96,7 +96,7 @@ public class AddLabel extends JFrame {
         btnAdd.addActionListener(new ActionListener() {
 
             public void actionPerformed(ActionEvent e) {
-                if(!"".equals(textField.getText()))
+                if (!"".equals(textField.getText()))
                     addlabels(Integer.parseInt(textField.getText()));
                 panel_1.revalidate();
 

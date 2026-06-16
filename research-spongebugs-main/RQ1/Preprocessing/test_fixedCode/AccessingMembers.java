@@ -5,7 +5,7 @@ static Object []obj  = null;
 
 public static void main(String[] args) {
     obj = new Object[2];
-    obj[1] = 10;//for example
+    obj[1] = Integer.valueOf(10);//for example
     printObject(1);
 }
 

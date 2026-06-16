@@ -1,3 +1,4 @@
+# has the token, used to check if LLM works at all. This is a test file, not part of the main pipeline.
 import requests
 
 API_URL = "https://llm.uod.otago.ac.nz/v1/chat/completions"

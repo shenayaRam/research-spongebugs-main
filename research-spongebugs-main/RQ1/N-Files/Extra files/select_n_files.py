@@ -1,3 +1,10 @@
+# This script reads a JSON file containing code issues, extracts the file paths 
+# from the 'component' field, and writes the unique file paths to a new text file. 
+# The input JSON is expected to have a structure where each issue has a 'component' 
+# field that includes the file path, possibly prefixed by a project name 
+# (e.g., "before_spongebugs:n_files/C102760.java"). The output will be a list of
+# unique file paths, one per line.
+
 import json
 import os
 

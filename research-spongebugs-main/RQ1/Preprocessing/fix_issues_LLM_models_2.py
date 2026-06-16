@@ -6,13 +6,13 @@ from tqdm import tqdm
 # =========================
 # CONFIG
 # =========================
-ISSUE_FILE = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\N-Files\issues_clean2.json"
-CODE_DIR   = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs2"
+ISSUE_FILE = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\N-Files\CleanedSonarQubeExtract.json"
+CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\sponspongebugs_6Files(raw files)gebugs2"
 OUTPUT_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\test_fixedCode"
 
 API_URL = "https://llm.uod.otago.ac.nz/v1/chat/completions"
-API_KEY = os.environ.get("OTAGO_LLM_API_KEY", "sk-key")
-MODEL   = "Kimi-K2.5"  # or your preferred model
+API_KEY = os.environ.get("OTAGO_LLM_API_KEY", "sk-y4hUBYJOEtXZVBDqbjbeGQ")
+MODEL = "Kimi-K2.5"  # or your preferred model
 
 HEADERS = {
     "Content-Type": "application/json",
@@ -21,10 +21,10 @@ HEADERS = {
 
 MAX_FILES = 6  # Set to None to process all
 
-TEMPERATURE       = 0.2
-TOP_P             = 0.75
+TEMPERATURE = 0.2
+TOP_P = 0.75
 FREQUENCY_PENALTY = 0.0
-PRESENCE_PENALTY  = 0.0
+PRESENCE_PENALTY = 0.0
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -105,6 +105,9 @@ def clean(text):
 # MAIN
 # =========================
 def main():
+
+    print("Testing fixing LLM call...")
+
     with open(ISSUE_FILE, "r", encoding="utf-8") as f:
         records = json.load(f)
 
@@ -120,7 +123,7 @@ def main():
             break
 
         file_key = record.get("file", "")
-        issues   = record.get("issues", [])
+        issues = record.get("issues", [])
 
         # Strip "project:filename" prefix
         name = file_key.split(":")[-1]
@@ -132,7 +135,7 @@ def main():
             print(f"[SKIP] No issues: {name}")
             continue
 
-        in_path  = os.path.join(CODE_DIR, name)
+        in_path = os.path.join(CODE_DIR, name)
         out_path = os.path.join(OUTPUT_DIR, name)
 
         if not os.path.exists(in_path):
@@ -148,7 +151,8 @@ def main():
                 code = f.readlines()
 
             prompt = build_prompt(code, issues)
-            fixed  = clean(call_llm(prompt))
+            print("[DEBUG] Prompt built, calling LLM...", prompt)
+            fixed = clean(call_llm(prompt))
 
             with open(out_path, "w", encoding="utf-8") as f:
                 f.write(fixed)

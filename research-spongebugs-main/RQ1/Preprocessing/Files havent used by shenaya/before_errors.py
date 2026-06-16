@@ -1,6 +1,7 @@
 
 # This script takes a SonarQube issues CSV, counts how often 
 # specific rules appear, and creates a clean summary report of violations per rule.
+
 import pandas as pd
 rules = [
 

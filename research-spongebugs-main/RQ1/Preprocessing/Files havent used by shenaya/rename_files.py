@@ -1,3 +1,6 @@
+# This script renames Java files in a specified directory to match the name of 
+# the public class defined within each file.
+
 import os
 import re
 import shutil

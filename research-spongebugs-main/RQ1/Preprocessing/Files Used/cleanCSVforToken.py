@@ -1,3 +1,6 @@
+# This script filters a CSV file to only include rows where the value in a 
+# specified column matches a list of allowed values from a text file.
+
 import pandas as pd
 
 # =========================

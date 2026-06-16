@@ -1,5 +1,7 @@
 # This script tests the end-to-end process of selecting the top 5 most severe issues from SonarQube,
 # building a prompt for Ollama, and saving the fixed code.
+# another file that was used for qwen testing
+
 
 import json
 import os
@@ -79,7 +81,6 @@ def build_prompt(code_lines, top_issues):
 
     tagged_code = "".join(tagged_lines)
 
-    # 🔥 IMPORTANT FIX: force ONLY Java output
     return f"""You are a Java code repair tool.
 
 RULES:

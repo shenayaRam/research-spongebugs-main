@@ -1,8 +1,10 @@
+#file used to simplify the original JSON dataset, keeping only LLM-relevant fields and grouping by file path. 
+#This is a preprocessing step before feeding the data into the LLM for fixing code issues.
 import json
 from collections import defaultdict
 
-INPUT_FILE = "before_rq2.json"
-OUTPUT_FILE = "issues_clean2.json"
+INPUT_FILE = "SonarQubeExtract.json"
+OUTPUT_FILE = "CleanedSonarQubeExtract.json"
 
 def simplify_issue(issue):
     """
