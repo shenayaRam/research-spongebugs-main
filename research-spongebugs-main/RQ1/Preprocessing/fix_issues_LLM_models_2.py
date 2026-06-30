@@ -7,7 +7,7 @@ from tqdm import tqdm
 # CONFIG
 # =========================
 ISSUE_FILE = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\N-Files\CleanedSonarQubeExtract.json"
-CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\sponspongebugs_6Files(raw files)gebugs2"
+CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs_6Files(raw files)"
 OUTPUT_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\test_fixedCode"
 
 API_URL = "https://llm.uod.otago.ac.nz/v1/chat/completions"
