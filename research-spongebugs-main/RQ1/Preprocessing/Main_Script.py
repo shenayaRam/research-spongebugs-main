@@ -9,8 +9,11 @@ from tqdm import tqdm
 # this file is the clean json file from SonarQube
 ISSUE_FILE = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\N-Files\CleanedSonarQubeExtract.json"
 # this folder has the 10 files for testing
-#CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs_10Files(raw files)"
-CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs2"
+# CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs_10Files(raw files)"
+# another test folder
+# CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs2"
+# main folder with all 2,593 files
+CODE_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\src\main\java\com\spongebugs(raw files)"
 OUTPUT_DIR = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\test_fixedCode"
 
 API_URL = "https://llm.uod.otago.ac.nz/v1/chat/completions"
@@ -26,7 +29,7 @@ HEADERS = {
     "Authorization": f"Bearer {API_KEY}"
 }
 
-MAX_FILES = None  # set to an int for testing, None to process all files
+MAX_FILES = 100  # set to an int for testing, None to process all files
 # hyperparameters for LLM call
 # Taken directly from research paper (Our results indicate that optimal performance is
 # achieved with a temperature below 0.5, top probability below
@@ -55,7 +58,7 @@ def call_llm(prompt: str, retries=2) -> str:
                 "role": "system",
                 "content": (
                     "You are a Java automated program repair system. "
-                    "Fix SonarQube issues and return ONLY the full corrected Java file. "
+                    "Fix sonarQube issues and return ONLY the full corrected Java source code. "
                     "No explanations, no markdown."
                 )
             },
@@ -116,16 +119,16 @@ def call_llm(prompt: str, retries=2) -> str:
 # =========================
 def build_prompt(code_text, issues):
     """
-    You have to fix all the SonarQube issues in the Java code below, specified between <java_code> and </java_code> tags.
-    All the SonarQube warnings that need to be fixed are specified below between <SonarQube_warnings> and </SonarQube_warnings> tags, as an array in JSON format.
+    You must fix all sonarQube issues in the Java code below, which is specified between <java_code> and </java_code> tags.
+    All sonarQube warnings that need to be fixed are specified below between <sonarQube_warnings> and </sonarQube_warnings> tags, as a JSON array.
     Return ONLY the full repaired Java source code.
-    No explanations, no markdown needed.
+    No explanations and no markdown needed.
     <java_code>
     ...
     </java_code>
-    <SonarQube_warnings>
+    <sonarQube_warnings>
     [...]
-    </SonarQube_warnings>
+    </sonarQube_warnings>
     """
 
     warnings = []
@@ -139,16 +142,16 @@ def build_prompt(code_text, issues):
     warnings_json = json.dumps(warnings, indent=6)
 
     prompt = (
-        "You have to fix all the SonarQube issues in the Java code below, specified between <java_code> and </java_code> tags.\n"
-        "All the SonarQube warnings that need to be fixed are specified below between <SonarQube_warnings> and </SonarQube_warnings> tags, as an array in JSON format.\n"
+        "You must fix all sonarQube issues in the Java code below, which is specified between <java_code> and </java_code> tags.\n"
+        "All sonarQube warnings that need to be fixed are specified below between <sonarQube_warnings> and </sonarQube_warnings> tags, as a JSON array.\n"
         "Return ONLY the full repaired Java source code.\n"
-        "No explanations, no markdown needed.\n"
+        "No explanations and no markdown needed.\n"
         "<java_code>\n"
         f"{code_text}\n"
         "</java_code>\n"
-        "<SonarQube_warnings>\n"
+        "<sonarQube_warnings>\n"
         f"{warnings_json}\n"
-        "</SonarQube_warnings>\n"
+        "</sonarQube_warnings>\n"
     )
 
     return prompt
@@ -180,8 +183,8 @@ def main():
     # The main entry point. Loops through all Java files that have SonarQube issues,
     # sends each one to the LLM for repair, and saves the fixed version to disk.
 
-    print("Starting LLM-based SonarQube repair pipeline...")
-    # Load the SonarQube issue data from the JSON file
+    print("Starting LLM-based sonarQube repair pipeline...")
+    # Load the sonarQube issue data from the JSON file
     with open(ISSUE_FILE, "r", encoding="utf-8") as f:
         records = json.load(f)
 

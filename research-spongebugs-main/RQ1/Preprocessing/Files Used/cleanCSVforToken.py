@@ -1,5 +1,6 @@
-# This script filters a CSV file to only include rows where the value in a 
-# specified column matches a list of allowed values from a text file.
+# This script takes a list of filenames from new_files.txt, looks for those 
+# filenames in the file column of token_counts.csv, keeps only the matching rows, 
+# and saves the result as token_counts_filtered.csv.
 
 import pandas as pd
 
@@ -10,7 +11,6 @@ FILE_LIST = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\N-Files\n
 CSV_FILE  = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\token_counts.csv"
 OUTPUT    = r"C:\research-spongebugs-main\research-spongebugs-main\RQ1\Preprocessing\token_counts_filtered.csv"
 
-# IMPORTANT: change this if your CSV column name is different
 COLUMN_NAME = "File"
 
 # =========================
